@@ -10,6 +10,7 @@ Sommaire:
 1. [Festisol 2021](#Festisol2021--Festisol2021)
 1. [Escape game](#escape-game--escape-game)
 1. [Reparation de jouets](https://github.com/arnaudrco/festisol/wiki#reparation-de-jouet)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 1. [Boite à outils](https://github.com/anumby-source/jouets/wiki#%C3%A9tape-1--la-bo%C3%AEte-%C3%A0-outils)
 
 
