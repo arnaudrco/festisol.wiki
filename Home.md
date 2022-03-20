@@ -6,6 +6,15 @@ Ateliers Numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/cat
 
 anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki)
 
+Sommaire:
+1. [Festisol2021](#Festisol2021--Festisol2021)
+1. [étape 2 : clique et teste](#étape-2--clique-et-teste)
+1. [étape 3 : click and connect](#étape-3--click-and-connect)
+1. [étape 4 : automates](#étape-4--automates)
+
+***
+# Festisol2021 
+
 https://github.com/arnaudrco/festisol/blob/main/voiture/voiture-circuit.mp4
 
 Nous préparons les animations du  "repair café numérique" de FESTISOL avec des maquettes, et la présentation de Nathan ( éco-délégué du Lycée Blaise Pascal d’Orsay ) sur le numérique vert. 
