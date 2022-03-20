@@ -16,6 +16,8 @@ Sommaire:
 ***
 # Festisol2021 
 
+![mjc2021](https://github.com/arnaudrco/exemples/blob/main/zero-dechet/mjc2021.png)
+
 https://github.com/arnaudrco/festisol/blob/main/voiture/voiture-circuit.mp4
 
 Nous préparons les animations du  "repair café numérique" de FESTISOL avec des maquettes, et la présentation de Nathan ( éco-délégué du Lycée Blaise Pascal d’Orsay ) sur le numérique vert. 
