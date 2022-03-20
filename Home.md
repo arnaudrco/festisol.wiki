@@ -7,10 +7,9 @@ Ateliers Numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/cat
 anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki)
 
 Sommaire:
-1. [Festisol2021](#Festisol2021--Festisol2021)
-1. [étape 2 : clique et teste](#étape-2--clique-et-teste)
-1. [étape 3 : click and connect](#étape-3--click-and-connect)
-1. [étape 4 : automates](#étape-4--automates)
+1. [Festisol 2021](#Festisol2021--Festisol2021)
+1. [Escape game](#escape-game--escape-game)
+
 
 ***
 # Festisol2021 
@@ -30,6 +29,8 @@ Jeux fabriqués avec des ojects recyclés, du bois ou du carton : Jacadi a dit�
 Voiture réparée. Les écrans avec des anciens connecteurs VGA ne sont plus aux normes actuelles HDMI ; les écrans sont souvent mis au rebut ; un petit automate les ressuscite en console vidéo ou un serveur wifi !
 
 ![meccano](https://github.com/arnaudrco/festisol/blob/main/meccano.png)
+
+# escape game
 
 Un ecape game avec Emmanuel, bénévole de l'association CSA FKB ; nous avons une grande table pour le parcours des robots ; voici une ancienne photo sans les robots  : les enfants font avancer un petit robot, le parcours est de plus en plus difficile avec les obstacles pour effectuer le parcours
 
