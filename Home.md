@@ -9,6 +9,8 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 Sommaire:
 1. [Festisol 2021](#Festisol2021--Festisol2021)
 1. [Escape game](#escape-game--escape-game)
+1. [Reparation de jouets](# Reparation de jouets)
+1. [Boite à outils](https://github.com/anumby-source/jouets/wiki#%C3%A9tape-1--la-bo%C3%AEte-%C3%A0-outils)
 
 
 ***
@@ -23,6 +25,8 @@ maquettes : des jouets écologiques ou recyclés pour enfants, un tournesol pour
 le numérique vert : le numérique consomme de l'énergie ? utilisez le numérique pour économiser l’énergie, faites du numérique engagé ! vous subissez le numérique ? passez au numérique vert en discutant autour d'un café pour une entraide informatique, découvrez la boite à outils des ateliers numériques ou faites du dépannage et du recyclage de jouets !
 
 Jeux fabriqués avec des ojects recyclés, du bois ou du carton : Jacadi a dit dans une boite de bonbons, je dessine avec un petit écran  sur arduino uno, un tournesol avec servomoteur, un tournesol avec moteur pas à pas recyclé, un ensemble de cymbales sans console réalisée avec un jouet recyclé
+
+# Reparation de jouets
 
 ![cymbale](https://github.com/arnaudrco/arnaud-rco/blob/main/cymbale.PNG)
 
