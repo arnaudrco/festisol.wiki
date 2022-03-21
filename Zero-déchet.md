@@ -4,6 +4,6 @@ Les petits appareils autonomes tombent souvent en panne pour une batterie qui ne
 
 ![zero-dechet](https://github.com/arnaudrco/exemples/blob/main/zero-dechet/zero-dechet.png)
 
-Présentation [zéro-dechet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
+Présentation Pdf [zéro-dechet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
 
 
