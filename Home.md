@@ -29,13 +29,7 @@ le numérique vert : le numérique consomme de l'énergie ? utilisez le numériq
 
 Jeux fabriqués avec des ojects recyclés, du bois ou du carton : Jacadi a dit dans une boite de bonbons, je dessine avec un petit écran  sur arduino uno, un tournesol avec servomoteur, un tournesol avec moteur pas à pas recyclé, un ensemble de cymbales sans console réalisée avec un jouet recyclé
 
-# Reparation de jouets
 
-![cymbale](https://github.com/arnaudrco/arnaud-rco/blob/main/cymbale.PNG)
-
-Voiture réparée. Les écrans avec des anciens connecteurs VGA ne sont plus aux normes actuelles HDMI ; les écrans sont souvent mis au rebut ; un petit automate les ressuscite en console vidéo ou un serveur wifi !
-
-![meccano](https://github.com/arnaudrco/festisol/blob/main/meccano.png)
 
 # escape game
 
