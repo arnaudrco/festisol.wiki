@@ -40,4 +40,4 @@ Installation MJC
 
 ![escape](https://github.com/arnaudrco/festisol/blob/main/escape2.png)
 
-[Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+Amusez vous à la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) dans https://github.com/arnaudrco/exemples/wiki
