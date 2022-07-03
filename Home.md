@@ -39,3 +39,5 @@ Un ecape game avec Emmanuel, bénévole de l'association CSA FKB ; nous avons un
 Installation MJC
 
 ![escape](https://github.com/arnaudrco/festisol/blob/main/escape2.png)
+
+[Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
