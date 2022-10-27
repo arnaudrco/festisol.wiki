@@ -6,4 +6,6 @@ Voiture réparée. Les écrans avec des anciens connecteurs VGA ne sont plus aux
 
 ![meccano](https://github.com/arnaudrco/festisol/blob/main/meccano.png)
 
-Ne jetez plus vos jouets ! Les jouets cassés sont souvent en plastique, ils sont très souvent réparables facilement. Lire la suite sur le [blog](https://www.repaircafe-orsay.org/reparer-les-jouets/)
+Ne jetez plus vos jouets ! Les jouets cassés sont souvent en plastique, ils sont très souvent réparables facilement. Lire la suite sur le [blog](https://www.repaircafe-orsay.org/reparer-les-jouets/) https://github.com/arnaudrco/exemples/wiki
+
+
