@@ -1,4 +1,4 @@
-Festisol 2022
+# Programme du 3/12 2022
 
 Construction de la journée du samedi 3 décembre de 15H à 18H salle Joséphine Baker à la MJC d'Orsay autour de la thématique " environnement et écologie ". Pendant cette journée, nous proposons des animations pour tous les publics sur ce thème pour sensibiliser de façon ludique et créative.
 
