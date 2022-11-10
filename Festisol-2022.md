@@ -10,3 +10,9 @@ Pour aller plus loin sur les activités réalisées à la Faculté d'Orsay au pr
 
 ![image](https://user-images.githubusercontent.com/90700891/195038601-2e89c575-fa5e-4cd2-b9e5-aa33a87edd0f.png)
 
+# Un robot coloré
+
+![image](https://user-images.githubusercontent.com/90700891/201124100-3ccf018b-d554-4481-aeb6-e05dd3be8c78.png)
+
+Des jeux pour les enfants sont préparés à partir de jouets réparés. Les enfants pourront aussi tester quelques robots amusants : guidés par un rayon de soleil, une bande papier blanche découpée et collée au sol, ou avec un portable pour le télécommander lorsqu’il est perdu. Le dernier robot est coloré . La voiture est guidée par un détecteur à ultrason pour éviter les obstacles. Il s’illumine avec une couleur variant en fonction de la distance . Un robot coloré utilise un guidage par ultrason à l’image des chauves souris ou des dauphins . Comme la voiture Robotik, il n’a pas besoin d’une application pour téléphone ou d’un logiciel PC : il créé une page internet lisible sous un simple navigateur ; il est économique et minimise le nombre de fils : la LED colorée utilise les temps morts d’écriture du capteur ultrason pour changer de couleur !
+
