@@ -2,7 +2,7 @@ Comment réparer une cymbale Nitendo ?
 
 les codes se trouvent [ici](https://github.com/arnaudrco/festisol/tree/main/cymbale)
 
-Nous avons trouvé un jouet cassé dont il reste le bloc composé de 5 cymbales. Les connecteurs sont arrachés. Nous avons voulu réparer ce jouet pour le faire fonctionner sans sa console d'origine 
+Nous avons trouvé un jouet cassé dont il reste le bloc composé de 5 cymbales. Les connecteurs sont arrachés. Nous avons réparé ce jouet pour le faire fonctionner sans sa console d'origine 
 
 ![image](https://user-images.githubusercontent.com/90700891/204108972-a3bc986f-dd18-43d5-bbdf-702ee5ffdbf0.png)
 
