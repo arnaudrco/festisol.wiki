@@ -1,6 +1,6 @@
 Comment réparer une cymbale Nitendo ?
 
-https://github.com/arnaudrco/festisol/tree/main/cymbale
+les codes se trouvent [ici](https://github.com/arnaudrco/festisol/tree/main/cymbale)
 
 # Réalisation d’une cymbale unique
 
@@ -13,11 +13,14 @@ La cymbale est composée d'un capteur piezzo
 
 # Réalisation d'un ensemble de 5 cymbales
 
-
-
 ## connexion sur PC
 
 Nous utilisons Hairless MIDI : logiciel libre en version Linux, Mac ou PC
 
 ![image](https://user-images.githubusercontent.com/90700891/204108714-6065ac29-0f27-4fd2-be4f-d5b25016bac7.png)
+
+## connexion des cymbales sur la console Nitendo
+
+![image](https://user-images.githubusercontent.com/90700891/204108839-d31d3ead-43d2-43ab-afc4-9b9ee8a0686e.png)
+
 
