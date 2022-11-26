@@ -1,4 +1,4 @@
-Comment réparer une cymbale Nitendo ?
+Comment réparer une cymbale Nintendo ?
 
 les codes se trouvent [ici](https://github.com/arnaudrco/festisol/tree/main/cymbale)
 
