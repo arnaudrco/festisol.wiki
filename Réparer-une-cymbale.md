@@ -15,7 +15,7 @@ La cymbale est composée d'un capteur piezzo
 
 ## connexion sur PC
 
-Nous utilisons Hairless MIDI : logiciel libre en version Linux, Mac ou PC
+Nous utilisons Hairless MIDI : logiciel libre en version Linux, Mac ou PC disponible [ici](http://projectgus.github.io/hairless-midiserial/)
 
 ![image](https://user-images.githubusercontent.com/90700891/204108714-6065ac29-0f27-4fd2-be4f-d5b25016bac7.png)
 
