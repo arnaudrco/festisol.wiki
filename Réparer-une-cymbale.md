@@ -18,6 +18,8 @@ La cymbale est composée d'un capteur piezzo
 
 # Réalisation d'un ensemble de 5 cymbales
 
+le code se trouve [ici](https://github.com/arnaudrco/festisol/blob/main/cymbale/batterie-5-cymbales.ino)
+
 ## connexion sur PC
 
 Nous utilisons Hairless MIDI : logiciel libre en version Linux, Mac ou PC disponible [ici](http://projectgus.github.io/hairless-midiserial/)
