@@ -8,7 +8,7 @@ Sommaire:
 1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 1. [Festisol 2021](#Festisol2021--Festisol2021)
 1. [Escape game](#escape-game--escape-game)
-1. [Reparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+1. [Reparation de cymbales électroniques](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 1. [Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
 1. [Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
