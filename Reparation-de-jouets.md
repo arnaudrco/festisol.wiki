@@ -2,6 +2,39 @@
 
 ![cymbale](https://github.com/arnaudrco/arnaud-rco/blob/main/cymbale.PNG)
 
+Comment réparer une cymbale Nintendo ?
+
+les codes se trouvent [ici](https://github.com/arnaudrco/festisol/tree/main/cymbale)
+
+Nous avons trouvé un jouet cassé dont il reste le bloc composé de 5 cymbales. Les connecteurs sont arrachés. Nous avons réparé ce jouet pour le faire fonctionner sans sa console d'origine 
+
+
+# Réalisation d’une cymbale unique
+
+![image](https://user-images.githubusercontent.com/90700891/204108666-a415176a-2a08-46c3-8c4b-81b0cb07e9c9.png)
+
+La cymbale est composée d'un capteur piezzo
+
+![image](https://user-images.githubusercontent.com/90700891/204108792-4e165879-6b4a-412e-91ec-541dc088aa2e.png)
+
+
+# Réalisation d'un ensemble de 5 cymbales
+
+le code se trouve [ici](https://github.com/arnaudrco/festisol/blob/main/cymbale/batterie-5-cymbales.ino)
+
+## connexion sur PC
+
+Nous utilisons Hairless MIDI : logiciel libre en version Linux, Mac ou PC disponible [ici](http://projectgus.github.io/hairless-midiserial/)
+
+![image](https://user-images.githubusercontent.com/90700891/204108714-6065ac29-0f27-4fd2-be4f-d5b25016bac7.png)
+
+## connexion des cymbales sur la console Nitendo
+
+![image](https://user-images.githubusercontent.com/90700891/204108839-d31d3ead-43d2-43ab-afc4-9b9ee8a0686e.png)
+
+
+
+
 https://github.com/arnaudrco/festisol/wiki/R%C3%A9parer-une-cymbale
 
 Voiture réparée. Les écrans avec des anciens connecteurs VGA ne sont plus aux normes actuelles HDMI ; les écrans sont souvent mis au rebut ; un petit automate les ressuscite en console vidéo ou un serveur wifi !
