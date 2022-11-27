@@ -28,7 +28,7 @@ La batterie utilisait la console Nintendo pour être commandée. Les sons produi
 
 ![image](https://user-images.githubusercontent.com/90700891/204108714-6065ac29-0f27-4fd2-be4f-d5b25016bac7.png)
 
-## connexion des cymbales sur la console Nitendo
+## connexion des cymbales sur la console Nintendo
 
 ![image](https://user-images.githubusercontent.com/90700891/204108839-d31d3ead-43d2-43ab-afc4-9b9ee8a0686e.png)
 
