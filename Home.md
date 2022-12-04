@@ -4,6 +4,9 @@ Welcome to the festisol wiki!
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+![image](https://user-images.githubusercontent.com/90700891/205485839-94ecda1b-f88f-4258-b684-0cbc17dcddf1.png)
+
+
 Sommaire:
 1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 1. [Festisol 2021](#Festisol2021--Festisol2021)
