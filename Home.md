@@ -48,4 +48,10 @@ Installation MJC
 
 ![escape](https://github.com/arnaudrco/festisol/blob/main/escape2.png)
 
+# Jouets réparés
+
+Voiture réparée. Les écrans avec des anciens connecteurs VGA ne sont plus aux normes actuelles HDMI ; les écrans sont souvent mis au rebut ; un petit automate les ressuscite en console vidéo ou un serveur wifi !
+
+![meccano](https://github.com/arnaudrco/festisol/blob/main/meccano.png)
+
 Amusez vous à la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) dans https://github.com/arnaudrco/exemples/wiki
