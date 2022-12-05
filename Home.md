@@ -1,4 +1,4 @@
-Welcome to the festisol wiki!
+Welcome to the festisol ( festival solidarité ) wiki!
 
 # arnaud-rco
 
