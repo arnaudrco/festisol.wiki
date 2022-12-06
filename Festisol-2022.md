@@ -8,11 +8,7 @@ Construction de la journée du samedi 3 décembre de 15H à 18H salle Joséphine
 
 Nous proposons la thématique "zéro déchet" avec un échange de bonnes pratiques autour du zéro déchet, de monter des jeux pour les enfants , de présenter les actions d'Anumby à Bures et SNL Orsay pour aider à réduire la consommation 
 
-Nous prévoyons des jeux ( avec des jouets construits ou réparés ), les bonnes pratiques autour du zéro déchet et des actions solidaires pour la sobriété énergétique
-
-Pour aller plus loin sur les activités réalisées à la Faculté d'Orsay au proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-
-![image](https://user-images.githubusercontent.com/90700891/195038601-2e89c575-fa5e-4cd2-b9e5-aa33a87edd0f.png)
+Nous avons prévu des jeux ( avec des jouets construits ou réparés ), les bonnes pratiques autour du zéro déchet et des actions solidaires pour la sobriété énergétique
 
 # Un robot coloré
 
@@ -21,4 +17,10 @@ Pour aller plus loin sur les activités réalisées à la Faculté d'Orsay au pr
 Des jeux pour les enfants sont préparés à partir de jouets réparés. Les enfants pourront aussi tester quelques robots amusants : guidés par un rayon de soleil, une bande papier blanche découpée et collée au sol, ou avec un portable pour le télécommander lorsqu’il est perdu. Le dernier robot est coloré . La voiture est guidée par un détecteur à ultrason pour éBienvneu à Festisol 2022 avec Philippe Président de l'Anumby devant la MJC Jacques Tati d'Orsayviter les obstacles. Il s’illumine avec une couleur variant en fonction de la distance . Un robot coloré utilise un guidage par ultrason à l’image des chauves souris ou des dauphins . Comme la voiture Robotik, il n’a pas besoin d’une application pour téléphone ou d’un logiciel PC : il créé une page internet lisible sous un simple navigateur ; il est économique et minimise le nombre de fils : la LED colorée utilise les temps morts d’écriture du capteur ultrason pour changer de couleur !
 
 voir également le projet de Bures https://www.anumby.org/micropython-sur-esp/
+
+Pour aller plus loin sur les activités réalisées à la Faculté d'Orsay au proto 204 [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
+![image](https://user-images.githubusercontent.com/90700891/195038601-2e89c575-fa5e-4cd2-b9e5-aa33a87edd0f.png)
+
+
 
