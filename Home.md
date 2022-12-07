@@ -8,6 +8,8 @@ Articles [anumby](https://www.anumby.org/anumby-prepare-festisol-2022/)
 
 ![image](https://user-images.githubusercontent.com/90700891/205485839-94ecda1b-f88f-4258-b684-0cbc17dcddf1.png)
 
+Les enfants ont joué près de l'estrade : la voiture s'amusait à partir en dessous, puis ressortait après un certain temps. Ils pouvaient observer sa lumière changer de couleur avant de ressortir à toute vitesse !
+
 Sommaire:
 1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 1. [Festisol 2021](#Festisol2021--Festisol2021)
