@@ -8,7 +8,7 @@ Les petits appareils autonomes tombent souvent en panne pour une batterie qui ne
 
 ![image](https://user-images.githubusercontent.com/90700891/212461004-388b5a7d-cfa3-4d25-a7b6-b922c3943d82.png)
 
-# des blocs standards 18650 
+# Des blocs souvent standards  
 
 ![image](https://user-images.githubusercontent.com/90700891/212461044-d94ab11e-8626-4bac-a52e-b6eee67d9dc5.png)
 
