@@ -1,3 +1,11 @@
+# Un robot coloré
+
+![image](https://user-images.githubusercontent.com/90700891/201124100-3ccf018b-d554-4481-aeb6-e05dd3be8c78.png)
+
+Des jeux pour les enfants sont préparés à partir de jouets réparés. Les enfants pourront aussi tester quelques robots amusants : guidés par un rayon de soleil, une bande papier blanche découpée et collée au sol, ou avec un portable pour le télécommander lorsqu’il est perdu. Le dernier robot est coloré . La voiture est guidée par un détecteur à ultrason pour éviter les obstacles. Il s’illumine avec une couleur variant en fonction de la distance . Un robot coloré utilise un guidage par ultrason à l’image des chauves souris ou des dauphins . Comme la voiture Robotik, il n’a pas besoin d’une application pour téléphone ou d’un logiciel PC : il créé une page internet lisible sous un simple navigateur ; il est économique et minimise le nombre de fils : la LED colorée utilise les temps morts d’écriture du capteur ultrason pour changer de couleur !
+
+code disponible [ici](https://github.com/anumby-source/RobotServiceJeunesse2022/tree/main/code/auto-test-multicouleur)
+
 # Programme du 3/12 2022
 
 Bienvenu à Festisol 2022 avec Philippe Président de l'Anumby devant la MJC Jacques Tati d'Orsay
@@ -10,11 +18,7 @@ Nous proposons la thématique "zéro déchet" avec un échange de bonnes pratiqu
 
 Nous avons prévu des jeux ( avec des jouets construits ou réparés ), les bonnes pratiques autour du zéro déchet et des actions solidaires pour la sobriété énergétique
 
-# Un robot coloré
 
-![image](https://user-images.githubusercontent.com/90700891/201124100-3ccf018b-d554-4481-aeb6-e05dd3be8c78.png)
-
-Des jeux pour les enfants sont préparés à partir de jouets réparés. Les enfants pourront aussi tester quelques robots amusants : guidés par un rayon de soleil, une bande papier blanche découpée et collée au sol, ou avec un portable pour le télécommander lorsqu’il est perdu. Le dernier robot est coloré . La voiture est guidée par un détecteur à ultrason pour éviter les obstacles. Il s’illumine avec une couleur variant en fonction de la distance . Un robot coloré utilise un guidage par ultrason à l’image des chauves souris ou des dauphins . Comme la voiture Robotik, il n’a pas besoin d’une application pour téléphone ou d’un logiciel PC : il créé une page internet lisible sous un simple navigateur ; il est économique et minimise le nombre de fils : la LED colorée utilise les temps morts d’écriture du capteur ultrason pour changer de couleur !
 
 voir également le projet de Bures https://www.anumby.org/micropython-sur-esp/
 
