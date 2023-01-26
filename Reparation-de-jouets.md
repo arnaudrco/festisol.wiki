@@ -1,16 +1,20 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+Les jouets sont souvent facilement réparables avec un multimètre ou simplement en vérifiant l'état du boîtier à piles
+
 https://www.repaircafe-orsay.org/reparer-les-jouets/
 
+Je propose de regarder une réparation plus complexe d'une batterie de 5 cymbales trouvée sans cables et fonctionnant à l'origine avec une console de jeux. 
+
 # Reparation d'une batterie de 5 cymbales
+
+Nous avons trouvé un jouet cassé dont il reste le bloc composé de 5 cymbales. Les connecteurs sont arrachés. Nous avons réparé ce jouet pour le faire fonctionner sans sa console d'origine 
 
 ![cymbale](https://github.com/arnaudrco/arnaud-rco/blob/main/cymbale.PNG)
 
 Comment réparer une cymbale Nintendo ?
 
 les codes se trouvent [ici](https://github.com/arnaudrco/festisol/tree/main/cymbale)
-
-Nous avons trouvé un jouet cassé dont il reste le bloc composé de 5 cymbales. Les connecteurs sont arrachés. Nous avons réparé ce jouet pour le faire fonctionner sans sa console d'origine 
 
 
 # Réalisation d’une cymbale unique
