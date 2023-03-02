@@ -1,7 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
-1. [Exemples](#Exemples)
 1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
@@ -11,11 +9,7 @@
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
-Les jouets sont souvent facilement réparables avec un peu de couture, avec un multimètre ou simplement en vérifiant l'état du boîtier à piles
-
-https://www.repaircafe-orsay.org/reparer-les-jouets/
-
-Jouets à télécommande IR https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-t%C3%A9l%C3%A9commande-IR
+Les jouets sont souvent facilement réparables avec un peu de couture, avec un multimètre ou simplement en vérifiant l'état du boîtier à piles https://www.repaircafe-orsay.org/reparer-les-jouets/
 
 Je propose de regarder une réparation plus complexe d'une batterie de 5 cymbales trouvée sans cables et fonctionnant à l'origine avec une console de jeux. 
 
@@ -53,7 +47,9 @@ La batterie utilisait la console Nintendo pour être commandée. Les sons produi
 
 ![image](https://user-images.githubusercontent.com/90700891/204108839-d31d3ead-43d2-43ab-afc4-9b9ee8a0686e.png)
 
+Ne jetez plus vos jouets ! Les jouets cassés sont souvent en plastique, ils sont très souvent réparables facilement. 
 
-Ne jetez plus vos jouets ! Les jouets cassés sont souvent en plastique, ils sont très souvent réparables facilement. Lire la suite sur le [blog](https://www.repaircafe-orsay.org/reparer-les-jouets/) et les exemples https://github.com/arnaudrco/exemples/wiki
+[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
 
 
