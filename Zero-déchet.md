@@ -23,4 +23,4 @@ Les petits appareils autonomes tombent souvent en panne pour une batterie qui ne
 
 Présentation Pdf [zéro-dechet](https://github.com/arnaudrco/exemples/blob/main/Zero-dechet.pdf)
 
-
+Ateliers-participatifs [ICI](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
