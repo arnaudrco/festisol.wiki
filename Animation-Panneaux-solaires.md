@@ -1,12 +1,31 @@
 Animation Panneaux solaires pour jardin à la MJC [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+* [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
+* [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
+* [ Réparation de jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+* [ Photovoltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+* [ Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
+* [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
+
+
 Préparation de la journée écologique du 13 mai avec Annabelle de la MJC, Lise et Claire
 
 ![image](https://user-images.githubusercontent.com/90700891/229824659-44a3cdc4-0f5e-4319-a19d-d84c966800fd.png)
 
+# Appareil a smoothie 
+
 Appareil a smoothie alimentation solaire pour mjc Orsay
 
 ![image](https://user-images.githubusercontent.com/90700891/229810867-8e98a414-16d8-4f30-9f2c-edc84b9f3447.png)
+
+Il vous faut
+
+* un panneau solaire de 15 V
+* régulateur de tension 
+* un onduleur
+* une vieille batterie ( voiture ou moto )
 
 # chargeur solaire 
 
@@ -26,5 +45,9 @@ l'ensemble revient à moins de 2 € et vous pouvez repartir avec votre montage 
 Au proto 204 ou à la MJC, article chargeur-solaire [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique#chargeur-solaire-avec-un-r%C3%A9gulateur-de-tension)
 
 
-voiture solaire
+# voiture solaire
 
+* [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
+* [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
+
+pour aller plus loin les ateliers [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
