@@ -9,6 +9,7 @@ Animation Panneaux solaires pour jardin à la MJC [exemples-de-montages](https:/
 * [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
 
+Il fait beau ou préparez des journées ensoleillées avec des montages de petits panneaux solaires
 
 Préparation de la journée écologique du 13 mai avec Annabelle de la MJC, Lise et Claire
 
