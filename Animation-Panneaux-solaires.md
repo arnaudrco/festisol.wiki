@@ -15,6 +15,14 @@ Préparation de la journée écologique du 13 mai avec Annabelle de la MJC, Lise
 
 ![image](https://user-images.githubusercontent.com/90700891/229824659-44a3cdc4-0f5e-4319-a19d-d84c966800fd.png)
 
+Le Repair Café réfléchit aux outillages des ateliers et participe à la journée du 13 mai 2023 à la MJC d’Orsay
+
+10h à 12h pour des réparations d’outils de jardinage, batteries, panneaux solaires
+
+15h à 17h pour une formation à l’affûtage des outils de jardin.
+
+Venez nombreux !
+
 # Appareil a smoothie 
 
 Appareil a smoothie alimentation solaire pour mjc Orsay
