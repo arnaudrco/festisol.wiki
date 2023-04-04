@@ -20,11 +20,11 @@ Appareil a smoothie alimentation solaire pour mjc Orsay
 
 ![image](https://user-images.githubusercontent.com/90700891/229810867-8e98a414-16d8-4f30-9f2c-edc84b9f3447.png)
 
-Il vous faut
+Le montage utilise
 
 * un panneau solaire de 15 V au moins
-* régulateur de tension 
-* un onduleur
+* régulateur de tension ( moins de 10€ )
+* un onduleur 220V
 * une vieille batterie ( voiture ou moto )
 
 wiki installation-photo-voltaïque [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
