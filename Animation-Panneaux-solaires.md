@@ -22,10 +22,12 @@ Appareil a smoothie alimentation solaire pour mjc Orsay
 
 Il vous faut
 
-* un panneau solaire de 15 V
+* un panneau solaire de 15 V au moins
 * régulateur de tension 
 * un onduleur
 * une vieille batterie ( voiture ou moto )
+
+wiki installation-photo-voltaïque [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 
 # chargeur solaire 
 
