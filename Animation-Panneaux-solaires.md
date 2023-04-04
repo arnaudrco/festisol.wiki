@@ -39,13 +39,26 @@ Il vous faut
 * régulateur de tension ( j'ai choisi le TP4056 )
 * une pile bouton rechargeable
 
-l'ensemble revient à moins de 2 € et vous pouvez repartir avec votre montage !
+l'ensemble revient à moins de 2 € et vous pouvez repartir avec votre montage si vous voulez !
 
 ![image](https://user-images.githubusercontent.com/90700891/229824216-ae9b4a3a-a075-4c43-b9bc-7ea74b518dd8.png)
 
 
 Au proto 204 ou à la MJC, article chargeur-solaire [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique#chargeur-solaire-avec-un-r%C3%A9gulateur-de-tension)
 
+# interrupteur solaire 
+
+avec un interrupteur sans contact, l'allume une petite lampe
+
+![image](https://user-images.githubusercontent.com/90700891/229832038-34e313a0-28ad-440d-8b28-c59e0ae0b2f6.png)
+
+Il vous faut
+
+* un petit panneau solaire de 5 V
+* interrupteur ( j'ai choisi le TTP223 )
+* une petite lampe LED
+
+l'ensemble revient à moins de 2 € et vous pouvez repartir avec votre montage si vous voulez !
 
 # voiture solaire
 
