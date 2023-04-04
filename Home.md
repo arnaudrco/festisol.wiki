@@ -11,6 +11,8 @@ Articles [anumby](https://www.anumby.org/anumby-prepare-festisol-2022/)
 Les enfants ont joué près de l'estrade : la voiture s'amusait à partir en dessous, puis ressortait après un certain temps. Ils pouvaient observer sa lumière changer de couleur avant de voir la voiture ressortir à toute vitesse !
 
 Sommaire:
+
+1. [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 1. [Festisol 2021](#Festisol2021--Festisol2021)
 1. [Escape game](#escape-game--escape-game)
