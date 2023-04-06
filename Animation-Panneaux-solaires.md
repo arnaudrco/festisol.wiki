@@ -69,6 +69,10 @@ Il vous faut
 
 l'ensemble revient à moins de 2 € et vous pouvez repartir avec votre montage si vous voulez !
 
+![image](https://user-images.githubusercontent.com/90700891/230302230-0a358c23-cc44-4170-811f-bd2f49ac2fed.png)
+
+https://www.repaircafe-orsay.org/1360-2/
+
 # voiture solaire
 
 [![voiture-circuit](https://user-images.githubusercontent.com/90700891/229835063-17986723-9bff-4a8b-a007-066f5ac124c8.gif)](https://raw.githubusercontent.com/arnaudrco/visio/main/voiture-circuit.gif)
