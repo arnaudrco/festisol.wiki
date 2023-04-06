@@ -19,7 +19,7 @@ Le Repair Café réfléchit aux outillages des ateliers et participe à la journ
 
 10h à 12h pour des réparations d’outils de jardinage, batteries, panneaux solaires
 
-15h à 17h pour une formation à l’affûtage des outils de jardin.
+15h à 17h pour une formation à l’affûtage des outils de jardin et une présentation de l’association anumby de Bures.
 
 Venez nombreux !
 
