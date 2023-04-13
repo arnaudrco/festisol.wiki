@@ -83,4 +83,7 @@ https://raw.githubusercontent.com/arnaudrco/visio/main/voiture-circuit.gif
 * [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
 * [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 
+![image](https://user-images.githubusercontent.com/90700891/231810133-309974d7-1637-40d3-a4c0-d51c4b5494d3.png)
+
+
 pour aller plus loin les ateliers [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
