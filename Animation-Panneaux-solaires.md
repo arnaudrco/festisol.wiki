@@ -11,7 +11,7 @@ Animation Panneaux solaires pour jardin à la MJC [exemples-de-montages](https:/
 
 Il fait beau ou préparez des journées ensoleillées avec des montages de petits panneaux solaires
 
-Préparation de la journée écologique du 13 mai avec Annabelle de la MJC, Lise et Claire
+Préparation de la journée écologique du 13 mai 2023 avec Annabelle de la MJC, Lise et Claire
 
 ![image](https://user-images.githubusercontent.com/90700891/229824659-44a3cdc4-0f5e-4319-a19d-d84c966800fd.png)
 
