@@ -35,7 +35,7 @@ Appareil a smoothie alimentation solaire pour mjc Orsay
 Le montage utilise
 
 * un panneau solaire de 15 V au moins
-* régulateur de tension ( moins de 10€ )
+* régulateur de tension ( moins de 10€ mais souvent inclus dans le panneau)
 * un onduleur 220V
 * une vieille batterie ( voiture ou moto )
 
