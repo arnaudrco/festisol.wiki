@@ -12,6 +12,7 @@ Essai d'un panneau pour animer le mixer à smoothies
 Articles [anumby](https://www.anumby.org/anumby-prepare-festisol-2022/)
 
 ![image](https://user-images.githubusercontent.com/90700891/205485839-94ecda1b-f88f-4258-b684-0cbc17dcddf1.png)
+
 [Animation jardin solaire 13 mai 2023 à la MJC d'Orsay](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 
 Les enfants ont joué près de l'estrade : la voiture s'amusait à partir en dessous, puis ressortait après un certain temps. Ils pouvaient observer sa lumière changer de couleur avant de voir la voiture ressortir à toute vitesse !
