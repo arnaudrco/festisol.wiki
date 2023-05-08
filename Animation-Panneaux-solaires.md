@@ -11,6 +11,16 @@ Animation Panneaux solaires pour jardin à la MJC [exemples-de-montages](https:/
 * [ Tournesol : Commande de cellule solaire](https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire)
 * [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
 
+# Le photo voltaïque expliqué aux enfants
+
+![image](https://user-images.githubusercontent.com/90700891/235086789-12c17c37-3f62-47ff-a63e-742467b83d05.png)
+
+Les enfants aiment poser des questions, c'est bien connu. Ce n'est pas toujours facile d'y répondre. Qu'est-ce que l’électricité ? Comment on fabrique l'électricité ? C'est avec des petits montages simples que j'ai tenté d'y répondre [ici](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+
+Un petit panneau solaire monté dans un jardin pour avoir une installation électrique autonome
+
+![image](https://user-images.githubusercontent.com/90700891/234829516-8dfca15a-e421-4d69-a4f7-dca442bde0a2.png)
+
 Il fait beau ou préparez des journées ensoleillées avec des montages de petits panneaux solaires
 
 ![image](https://user-images.githubusercontent.com/90700891/235086463-890f6e82-29b3-490c-928a-4a28e96373c9.png)
