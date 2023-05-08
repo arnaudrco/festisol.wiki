@@ -30,13 +30,6 @@ Préparation de la journée écologique du 13 mai 2023 avec Annabelle de la MJC,
 
 ![image](https://user-images.githubusercontent.com/90700891/229824659-44a3cdc4-0f5e-4319-a19d-d84c966800fd.png)
 
-Le Repair Café réfléchit aux outillages des ateliers et participe à la journée du 13 mai 2023 à la MJC d’Orsay
-
-10h à 12h pour des réparations d’outils de jardinage, batteries, panneaux solaires
-
-15h à 17h pour une formation à l’affûtage des outils de jardin et une présentation de l’association anumby de Bures.
-
-Venez nombreux !
 
 # Appareil a smoothie 
 
@@ -100,5 +93,14 @@ https://raw.githubusercontent.com/arnaudrco/visio/main/voiture-circuit.gif
 
 ![image](https://user-images.githubusercontent.com/90700891/231810133-309974d7-1637-40d3-a4c0-d51c4b5494d3.png)
 
+# Agir pour demain
+
+Le Repair Café réfléchit aux outillages des ateliers et participe à la journée du 13 mai 2023 à la MJC d’Orsay
+
+10h à 12h pour des réparations d’outils de jardinage, batteries, panneaux solaires
+
+15h à 17h pour une formation à l’affûtage des outils de jardin et une présentation de l’association anumby de Bures.
+
+Venez nombreux !
 
 pour aller plus loin les ateliers [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
