@@ -31,7 +31,7 @@ Préparation de la journée écologique du 13 mai 2023 avec Annabelle de la MJC,
 ![image](https://user-images.githubusercontent.com/90700891/229824659-44a3cdc4-0f5e-4319-a19d-d84c966800fd.png)
 
 
-# Appareil a smoothie 
+## Appareil a smoothie 
 
 Appareil a smoothie alimentation solaire pour mjc Orsay
 
@@ -46,7 +46,7 @@ Le montage utilise
 
 Plus de détail sur une installation-photo-voltaïque [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
 
-# chargeur solaire 
+## chargeur solaire 
 
 avec un régulateur de tension
 
@@ -63,7 +63,7 @@ l'ensemble revient à moins de 2 € et vous pouvez repartir avec votre montage 
 
 Au proto 204 ou à la MJC, article chargeur-solaire [ici](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique#chargeur-solaire-avec-un-r%C3%A9gulateur-de-tension)
 
-# interrupteur solaire 
+## interrupteur solaire 
 
 avec un interrupteur sans contact, l'allume une petite lampe
 
@@ -81,7 +81,7 @@ l'ensemble revient à moins de 2 € et vous pouvez repartir avec votre montage 
 
 https://www.repaircafe-orsay.org/1360-2/
 
-# voiture solaire
+## voiture solaire
 
 [![voiture-circuit](https://user-images.githubusercontent.com/90700891/229835063-17986723-9bff-4a8b-a007-066f5ac124c8.gif)](https://raw.githubusercontent.com/arnaudrco/visio/main/voiture-circuit.gif)
 
