@@ -91,8 +91,6 @@ https://raw.githubusercontent.com/arnaudrco/visio/main/voiture-circuit.gif
 * [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
 * [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 
-![image](https://user-images.githubusercontent.com/90700891/231810133-309974d7-1637-40d3-a4c0-d51c4b5494d3.png)
-
 # Agir pour demain
 
 Le Repair Café réfléchit aux outillages des ateliers et participe à la journée du 13 mai 2023 à la MJC d’Orsay
@@ -102,5 +100,7 @@ Le Repair Café réfléchit aux outillages des ateliers et participe à la journ
 15h à 17h pour une formation à l’affûtage des outils de jardin et une présentation de l’association anumby de Bures.
 
 Venez nombreux !
+
+![image](https://user-images.githubusercontent.com/90700891/231810133-309974d7-1637-40d3-a4c0-d51c4b5494d3.png)
 
 pour aller plus loin les ateliers [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
