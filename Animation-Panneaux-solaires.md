@@ -2,6 +2,11 @@ Animation Panneaux solaires pour jardin à la MJC [exemples-de-montages](https:/
 
 ![image](https://user-images.githubusercontent.com/90700891/235277927-8954e7fd-f427-4c8a-a27f-b63ea84fa118.png)
 
+Article [ici](https://www.repaircafe-orsay.org/trois-repair-cafe/)
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/cdb96d31-1620-4246-a6ed-d8e48643e630)
+
+
 * [ Jouets pour petits et grands](https://github.com/anumby-source/jouets/wiki)
 * [ Jouets pour petits](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [ Jouets arduino](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
