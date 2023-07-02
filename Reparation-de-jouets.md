@@ -1,5 +1,6 @@
 Reparation de jouets [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 1. [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 1. [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 1. [Télécommandes diverses](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
@@ -8,6 +9,10 @@ Reparation de jouets [exemples-de-montages](https://github.com/arnaudrco/exemple
 1. [Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+Une petite moto électrique abandonnée dans la rue ; la batterie au plomb a été changée contre une batterie provenant d'un PC portable : elle s'allume, vrombit et avance sans problème !
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/67258243-0012-48d5-98e6-a70e341cab42)
 
 Les jouets sont souvent facilement réparables avec un peu de couture, avec un multimètre ou simplement en vérifiant l'état du boîtier à piles https://www.repaircafe-orsay.org/reparer-les-jouets/
 
