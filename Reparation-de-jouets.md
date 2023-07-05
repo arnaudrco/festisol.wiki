@@ -10,6 +10,10 @@ Reparation de jouets [exemples-de-montages](https://github.com/arnaudrco/exemple
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
+Une voiture sans télécommande ? Pas facile mais j'ai pu refaire une nouvelle électronique à partir des élements restants
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/e773fd54-263e-4987-8798-631485640471)
+
 Une petite moto électrique abandonnée dans la rue ; la batterie au plomb a été changée contre une batterie provenant d'un PC portable : elle s'allume, vrombit et avance sans problème !
 
 ![image](https://github.com/arnaudrco/festisol/assets/90700891/67258243-0012-48d5-98e6-a70e341cab42)
