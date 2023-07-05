@@ -10,7 +10,7 @@ Reparation de jouets [exemples-de-montages](https://github.com/arnaudrco/exemple
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
-Une voiture sans télécommande ? Pas facile mais j'ai pu refaire une nouvelle électronique à partir des élements restants
+Une voiture sans  [télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande) ? Pas facile mais j'ai pu refaire une nouvelle électronique à partir des élements restants
 
 ![image](https://github.com/arnaudrco/festisol/assets/90700891/e773fd54-263e-4987-8798-631485640471)
 
