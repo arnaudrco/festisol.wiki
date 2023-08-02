@@ -1,5 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires), la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets), festival [Festisol](https://github.com/arnaudrco/festisol/wiki/Festisol-2022) ...
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/a3c2c32c-b9de-41a0-aa5a-2207033fd478)
+
 # festival solidarité et activités MJC Orsay
 
 ![image](https://user-images.githubusercontent.com/90700891/235116195-f4ccb769-bd78-42c6-afd0-ca8d05964f85.png)
@@ -8,9 +12,7 @@ Essai d'un panneau pour animer le mixer à smoothies
 
 ![image](https://user-images.githubusercontent.com/90700891/231807697-4e300bf5-ce04-4b9b-be65-2a17cc2857c9.png)
 
-De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires), la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) à la MJC ou pendant le festival [Festisol](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
 
-![image](https://github.com/arnaudrco/festisol/assets/90700891/a3c2c32c-b9de-41a0-aa5a-2207033fd478)
 
 Articles [anumby](https://www.anumby.org/anumby-prepare-festisol-2022/)
 
