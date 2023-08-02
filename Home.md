@@ -4,14 +4,13 @@ festisol [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [fes
 
 ![image](https://user-images.githubusercontent.com/90700891/235116195-f4ccb769-bd78-42c6-afd0-ca8d05964f85.png)
 
-De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires), la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) à la MJC ou pendant le festival [Festisol](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
-
-![image](https://github.com/arnaudrco/festisol/assets/90700891/a3c2c32c-b9de-41a0-aa5a-2207033fd478)
-
 Essai d'un panneau pour animer le mixer à smoothies
 
 ![image](https://user-images.githubusercontent.com/90700891/231807697-4e300bf5-ce04-4b9b-be65-2a17cc2857c9.png)
 
+De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires), la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) à la MJC ou pendant le festival [Festisol](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/a3c2c32c-b9de-41a0-aa5a-2207033fd478)
 
 Articles [anumby](https://www.anumby.org/anumby-prepare-festisol-2022/)
 
