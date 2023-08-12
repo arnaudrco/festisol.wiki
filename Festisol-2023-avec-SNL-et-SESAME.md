@@ -7,4 +7,6 @@ novembre 2023 Festival des solidarités du 15 novembre au 2 décembre
 
 Proposition d’un événement autour d’une cueillette-partage des fruits de l’arbre à kakis situé derrière la mairie d’Orsay à articuler avec l’association Sésame pour une « Disco Soupe » (préparation d’une soupe collective en musique) ou avec un autre événement sur l’aide alimentaire 
 
-![image](https://github.com/arnaudrco/festisol/assets/90700891/5f13e045-1af2-409c-90c7-aa29106caed6)
+![image](https://github.com/arnaudrco/festisol/assets/90700891/5b73f091-b05b-47c2-946d-b680a2e7e269)
+
+
