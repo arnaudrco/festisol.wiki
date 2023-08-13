@@ -9,9 +9,19 @@ Proposition d’un événement autour d’une cueillette-partage des fruits de l
 
 ![image](https://github.com/arnaudrco/festisol/assets/90700891/5b73f091-b05b-47c2-946d-b680a2e7e269)
 
+# références
+
+Site [SNL groupement GLS d'Orsay](https://www.snl-union.org/ou-nous-trouver/snl-essonne/gls-dorsay/)
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/5d81254d-9355-4700-8f2a-b7c2ac583381)
+
+Sesame [residence-accueil-sesame-orsay](https://www.fondation-amisdelatelier.org/etablissements/residence-accueil-sesame-orsay)
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/3d0bc61f-af7f-4347-9a1f-0d7e9fd0e585)
 
 Pages connexes :
 
+1. [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
