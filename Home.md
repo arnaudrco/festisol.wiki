@@ -1,5 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
+
 De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires), la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets), festival [Festisol](https://github.com/arnaudrco/festisol/wiki/Festisol-2022) ...
 
 ![image](https://github.com/arnaudrco/festisol/assets/90700891/a3c2c32c-b9de-41a0-aa5a-2207033fd478)
