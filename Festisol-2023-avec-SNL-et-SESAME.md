@@ -1,6 +1,28 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-novembre 2023 Festival des solidarités du 15 novembre au 2 décembre 
+Festival des solidarités du 15 novembre au 2 décembre 
+
+# DISCO Soupe 18 novembre 2023
+
+10h à 12h : atelier créatif " L'oignon fait la force ! " - création de pancartes avec des jeux de mots sur les légumes 
+
+> Devant la médiathèque du centre-ville
+
+14h-18h30 : atelier disco-soupe " Le gâchis, salsifi ! "
+
+> Maison Jacques Tati - extérieur
+
+15h30-18h30 : animations - participez à des animations et festivités pour tous les âges :
+
+    jeu de rôle (CCFD Terre Solidaire) : salle Baker ou accueil
+    langa (Dogondoutchi-Niger) : en extérieur (sous tonnelle)
+    boîte mystère (MJC) : en extérieur, avec disco-soupe
+    ateliers créatifs (MJC) :  salle Baker ou accueil
+    réparation d'objets (Repair Café) : en extérieur
+    jeux de société sur le thème de la solidarité (MJC) : salle Baker ou accueil
+    visite libre des expositions
+
+Maison Jacques Tati 
 
 ![image](https://github.com/arnaudrco/festisol/assets/90700891/0e55d04b-ce5c-4c4b-93fa-91f6e00817a3)
 
