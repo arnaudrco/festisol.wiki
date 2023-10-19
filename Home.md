@@ -58,6 +58,9 @@ Jeux fabriqués avec des ojects recyclés, du bois ou du carton : Jacadi a dit�
 
 # escape game
 
+![image](https://github.com/arnaudrco/festisol/assets/90700891/1725e2b4-e21c-4b8c-9290-d35958d579b2)
+
+
 Un ecape game avec Emmanuel, bénévole de l'association CSA FKB ; nous avons une grande table pour le parcours des robots ; voici une ancienne photo sans les robots  : les enfants font avancer un petit robot, le parcours est de plus en plus difficile avec les obstacles pour effectuer le parcours
 
 ![escape](https://github.com/arnaudrco/festisol/blob/main/escape.png)
