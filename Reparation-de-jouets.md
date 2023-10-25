@@ -56,6 +56,8 @@ La batterie utilisait la console Nintendo pour être commandée. Les sons produi
 
 ![image](https://user-images.githubusercontent.com/90700891/204108839-d31d3ead-43d2-43ab-afc4-9b9ee8a0686e.png)
 
+EN COURS Une version sans logiciel ( vue comme un clavier musical en mode USB HID ) 
+
 Ne jetez plus vos jouets ! Les jouets cassés sont souvent en plastique, ils sont très souvent réparables facilement. 
 
 [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
