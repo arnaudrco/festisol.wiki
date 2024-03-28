@@ -75,6 +75,8 @@ Voiture réparée. Les écrans avec des anciens connecteurs VGA ne sont plus aux
 
 Amusez vous à la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) dans https://github.com/arnaudrco/exemples/wiki
 
+Mots clés 
+
 [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 [Animations2021](https://github.com/arnaudrco/visio/wiki/Animations-2021)
@@ -92,7 +94,6 @@ Amusez vous à la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/w
 [Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 [électricité](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
 [Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
-[Electroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 [Escape Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 [Festisol](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
@@ -104,9 +105,9 @@ Amusez vous à la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/w
 [IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 [jardin solaire](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
-[Jouets à construire pour tout petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
-[Jouets à construire](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
-[jouets](https://github.com/anumby-source/jouets/wiki)
+[Jouets](https://github.com/anumby-source/jouets/wiki)
+[Jouets pour petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+[Jouets amusants](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
 [Logiciels](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 [LUDOMAT](https://github.com/arnaudrco/visio/wiki/LUDOMAT)
