@@ -75,27 +75,7 @@ Voiture réparée. Les écrans avec des anciens connecteurs VGA ne sont plus aux
 
 Amusez vous à la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) dans https://github.com/arnaudrco/exemples/wiki
 
-<!DOCTYPE html>
-
-<html>
-<head>
-	
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 7.3.7.2 (Linux)"/>
-	<style type="text/css">
-		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
-		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
-		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
-		comment { display:none;  } 
-	</style>
-	
-</head>
-
-<body>
-
 [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
---
 [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 [Animations2021](https://github.com/arnaudrco/visio/wiki/Animations-2021)
 [Animations2022](https://github.com/arnaudrco/visio/wiki/Animations-2022)
@@ -166,8 +146,3 @@ Amusez vous à la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/w
 [Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
 
 
-</body>
-</body>
-
-</html>
-</html>
