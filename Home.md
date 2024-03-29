@@ -75,7 +75,7 @@ Voiture réparée. Les écrans avec des anciens connecteurs VGA ne sont plus aux
 
 Amusez vous à la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets) dans https://github.com/arnaudrco/exemples/wiki
 
-Mots clés [en cours]
+[Mots clés [en cours]](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
 A [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
