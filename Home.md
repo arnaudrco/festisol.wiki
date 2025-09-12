@@ -59,6 +59,9 @@ le numérique vert : le numérique consomme de l'énergie ? utilisez le numériq
 
 présentation de Nathan ( éco-délégué du Lycée Blaise Pascal d’Orsay ) sur le numérique vert [ici](https://github.com/arnaudrco/festisol/blob/main/Pr%C3%A9sentation%201.0.pptx)
 
+<img width="693" height="360" alt="image" src="https://github.com/user-attachments/assets/d0034020-e701-47d8-af32-ec513c2fcdb3" />
+
+
 ## Jouets
 
 Jeux fabriqués avec des ojects recyclés, du bois ou du carton : Jacadi a dit dans une boite de bonbons, je dessine avec un petit écran  sur arduino uno, un tournesol avec servomoteur, un tournesol avec moteur pas à pas recyclé, un ensemble de cymbales sans console réalisée avec un jouet recyclé
