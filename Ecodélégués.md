@@ -11,10 +11,11 @@ Pour les éco délégués je peux proposer d'utiliser un multimètre pour les r�
 
 L'idée est de reprendre une animation comme celle service entretien et pour un groupe restreint aux Muses une visite
 
+[service entretien](https://www.repaircafe-orsay.org/animation-du-repair-cafe-a-la-mairie-dorsay/)
+
 Nous organisons déjà des présentations à la MJC
 
 [festisol](https://github.com/arnaudrco/festisol/wiki)
-
 
 
 <img width="527" height="217" alt="image" src="https://github.com/user-attachments/assets/6b41b00e-7697-4efe-aa77-436713647928" />
