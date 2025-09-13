@@ -2,7 +2,11 @@ Ecodélégués
 
 Corinne va mercredi prochain avec Gilles proposer des animations au Lycée d'Orsay. Qui souhaite venir ou apporter des idées ? Pour l'instant le projet est en cours de montage. Corinne fait déjà des animations couture.
 
-Pour les éco délégués je peux proposer d'utiliser un multimètre pour les réparations. Nous avons des alimentations de laboratoire. Pour les scientifiques un oscilloscope en mode xy...L'idée est de reprendre une animation comme celle service entretien et pour un groupe restreint aux Muses une visite
+Pour les éco délégués je peux proposer d'utiliser un multimètre pour les réparations. Nous avons des alimentations de laboratoire. Pour les scientifiques un oscilloscope en mode xy...
+
+[traceur de caractéristiques](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables#oscillo-en-mode-xy--traceur-de-caract%C3%A9ristiques)
+
+L'idée est de reprendre une animation comme celle service entretien et pour un groupe restreint aux Muses une visite
 
 Nous organisons déjà des présentations à la MJC
 
