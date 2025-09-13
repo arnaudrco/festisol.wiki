@@ -4,6 +4,9 @@ Corinne va mercredi prochain avec Gilles proposer des animations au Lycée d'Ors
 
 Pour les éco délégués je peux proposer d'utiliser un multimètre pour les réparations. Nous avons des alimentations de laboratoire. Pour les scientifiques un oscilloscope en mode xy...
 
+<img width="780" height="580" alt="image" src="https://github.com/user-attachments/assets/5f3bdfc5-bc6e-4209-bdbf-e0e302c3bfb1" />
+
+
 [traceur de caractéristiques](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables#oscillo-en-mode-xy--traceur-de-caract%C3%A9ristiques)
 
 L'idée est de reprendre une animation comme celle service entretien et pour un groupe restreint aux Muses une visite
