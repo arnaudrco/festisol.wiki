@@ -1,4 +1,4 @@
-Ecodélégués
+# vers d'autres actions Ecodélégués Orsay
 
 Corinne va mercredi prochain avec Gilles proposer des animations au Lycée d'Orsay. Qui souhaite venir ou apporter des idées ? Pour l'instant le projet est en cours de montage. Corinne fait déjà des animations couture.
 
