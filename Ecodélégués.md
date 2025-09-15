@@ -27,3 +27,14 @@ Des défis et la participation à des Prix
 Des études pour des étudiants
 
 [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
+
+# [troque ton froc](https://lyc-pascal-orsay.ac-versailles.fr/spip.php?article57)
+
+<img width="580" height="278" alt="image" src="https://github.com/user-attachments/assets/40c922e9-32e9-4865-ac23-2434d87fb42f" />
+
+
+
+Les projets éco-responsables du Lycée Blaise Pascal
+Par Nathalie Nabli, professeure de SVT et coordinatrice du projet
+
+Le projet auquel nous participons avec les lycéens c'est "troque ton froc", pour lutter contre la fast-fashion. Ils récupèrent des vêtements, on les répare et "customize", on cache les marques par des broderies ou tissus appliqué. Ensuite ils font une grande séance de troc : on apporte des vêtements qu'on ne met plus pour les échanger contre ceux customisés. Cela permet de varier sa garde robe sans alourdir le bilan carbone. On a commencé en 2025, et les idées évoluent : dans l'air, récupérer les tissus en bon état des vêtements trop abîmés pour coudre des choses nouvelles, ou bien les couper en lanière pour faire du tissage ou des pelotes qu'ils pourront crocheter (souvent pour faire des paniers)...
