@@ -2,7 +2,11 @@
 
 vers d'autres actions avec les Ecodélégués d'Orsay
 
-Corinne va mercredi prochain avec Gilles proposer des animations au Lycée d'Orsay. Qui souhaite venir ou apporter des idées ? Pour l'instant le projet est en cours de montage. Corinne fait déjà des animations couture.
+## présentation du 17 septembre 2025 à Blaise Pascal
+
+Corinne a été avec Gilles proposer des animations au Lycée d'Orsay.Tous les Ecodélégués n'étaient pas présents et une deuxième session est prévue. Nous prévoyons d'apporter quelques objets à réparer, de présenter quelques réparations (Laurent) et des défis environnementaux et sociétaux de la réparation (Arnaud)
+
+Qui souhaite apporter des idées ? Pour l'instant le projet est en cours de montage. Corinne fait déjà des animations couture.
 
 Pour les éco délégués je peux proposer d'utiliser un multimètre pour les réparations. Nous avons des alimentations de laboratoire. Pour les scientifiques un oscilloscope en mode xy...
 
