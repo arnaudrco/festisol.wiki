@@ -4,7 +4,7 @@ vers d'autres actions avec les Ecodélégués d'Orsay
 
 ## présentation du 17 septembre 2025 à Blaise Pascal
 
-Corinne a été avec Gilles proposer des animations au Lycée d'Orsay.Tous les Ecodélégués n'étaient pas présents et une deuxième session est prévue. Nous prévoyons d'apporter quelques objets à réparer, de présenter quelques réparations (Laurent) et des défis environnementaux et sociétaux de la réparation (Arnaud)
+Corinne a été avec Gilles proposer des animations au Lycée d'Orsay.Tous les Ecodélégués n'étaient pas présents et une deuxième session est prévue. Nous prévoyons d'apporter quelques objets à réparer, de présenter quelques réparations (Laurent) et les défis environnementaux et sociétaux de la réparation (Arnaud)
 
 Qui souhaite apporter des idées ? Pour l'instant le projet est en cours de montage. Corinne fait déjà des animations couture.
 
