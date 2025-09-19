@@ -17,7 +17,7 @@ Pour les éco délégués je peux proposer d'utiliser un multimètre pour les r�
 
 L'idée est de reprendre une animation comme celle service entretien et pour un groupe restreint aux Muses une visite
 
-[service entretien](https://www.repaircafe-orsay.org/animation-du-repair-cafe-a-la-mairie-dorsay/)
+[service entretien](https://www.repaircafe-orsay.org/animation-du-repair-cafe-a-la-mairie-dorsay/). Le public était totalement différent. La séance de sensibilisation à la réparation avec le service entretien de la Mairie d’Orsay a été plébicitée
 
 Nous organisons déjà des présentations à la MJC
 
