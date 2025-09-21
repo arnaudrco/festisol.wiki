@@ -59,7 +59,10 @@ alcool et sucre, surtout pas de miel
 <img width="552" height="466" alt="image" src="https://github.com/user-attachments/assets/ad49bb16-a140-4324-b721-3df37ef40030" />
 
 
-installation de pièges
+## installation de pièges
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/b65ccc1c-a6f9-4fe4-81d8-1c030f146c3f" />
+
 
 Yannick d'Orsay suit l'installation de pièges
 
