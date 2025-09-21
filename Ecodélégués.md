@@ -53,6 +53,8 @@ Les frelons asiatiques sont nombreux à Blaise Pascal. En adoptant un vol statio
 
 alcool et sucre, surtout pas de miel
 
+Commentaire de Patrick : Pas de miel pour les pièges à frelon. Une recette classique d'appât est un tiers bière (de mémoire je ne sais jamais si brune ou blonde...) un tiers vin blanc plutôt doux, un tiers sirop de cassis. Du fait de la présence d'alcool, les abeilles ne sont pas attirées. Un piège bien fait donc sélectif ne laisse entrer que les frelons asiatiques et pas les européens (qui sont plus gros) et laisse ressortir les abeilles guêpes et autres insectes plus petit. Une des difficultés est d'avoir un appât qui fonctionne, le sucré ne fonctionne plus bien maintenant ( bien en juillet août chez moi)
+
 
 ## nids de frelons
 
