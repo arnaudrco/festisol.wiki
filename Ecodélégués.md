@@ -68,6 +68,10 @@ Commentaire de Patrick : Pas de miel pour les pièges à frelon. Une recette cla
 
 Yannick d'Orsay suit l'installation de pièges
 
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/96af0524-c398-4220-a1c8-cec40e0d7ecc" />
+
+# References
+
 https://www.unaf-apiculture.info/ 
 
 https://www.cevennes-parcnational.fr/
