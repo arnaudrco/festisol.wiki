@@ -76,6 +76,11 @@ https://www.unaf-apiculture.info/
 
 https://www.cevennes-parcnational.fr/
 
+Avec ANUMBY piège à [moustiques](https://github.com/arnaudrco/exemples/wiki/Pi%C3%A8ge-%C3%A0-moustiques)
+
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/3255439d-c539-45fe-a5fe-5b0c6f9e4e96" />
+
+
 
 1. [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
