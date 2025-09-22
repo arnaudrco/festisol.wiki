@@ -70,7 +70,7 @@ Yannick d'Orsay suit l'installation de pièges
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/96af0524-c398-4220-a1c8-cec40e0d7ecc" />
 
-Piège avec sirop de cassis rempli de frelons asiatiques
+Piège avec sirop de cassis, alcool, rempli de frelons asiatiques
 
 <img width="547" height="695" alt="image" src="https://github.com/user-attachments/assets/7ec1dbc2-9e4c-45ee-8e6d-368630acc87f" />
 
