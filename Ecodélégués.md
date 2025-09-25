@@ -2,6 +2,18 @@
 
 vers d'autres actions avec les Ecodélégués d'Orsay
 
+Nous avons au repair café la visite d'éco délégués de Blaise Pascal encadrés par une enseignante.
+
+Pour les séances Repair Café, les dates suivantes sont proposées. 
+
+8 octobre 2025
+19 novembre
+10 décembre
+14 janvier 2026
+11 février
+
+Des lycéens vont venir sur inscription sur ces dates
+
 ## présentation du 17 septembre 2025 à Blaise Pascal
 
 Corinne a été avec Gilles proposer des animations au Lycée d'Orsay.Tous les Ecodélégués n'étaient pas présents et une deuxième session est prévue. Nous prévoyons d'apporter quelques objets à réparer, de présenter quelques réparations (Laurent) et les défis environnementaux et sociétaux de la réparation (Arnaud)
