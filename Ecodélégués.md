@@ -1,11 +1,20 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
+
+
+
 # Actions Ecodélégués Orsay
+
+## réparer en 3D
+
+Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D)[ Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D),
+[amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
+[programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) 
 
 [Objet tout fait sur internet](https://www.thingiverse.com/thing:900979)
 
 <img width="325" height="326" alt="image" src="https://github.com/user-attachments/assets/af2a27f5-af80-4757-b769-711e59c69ccb" />
 
-
-vers d'autres actions avec les Ecodélégués d'Orsay
+## apprendre à tout réparer avec les Ecodélégués d'Orsay
 
 Nous avons au repair café la visite d'éco délégués de Blaise Pascal encadrés par une enseignante.
 
