@@ -100,6 +100,11 @@ Piège avec sirop de cassis, alcool, rempli de frelons asiatiques
 
 <img width="547" height="695" alt="image" src="https://github.com/user-attachments/assets/7ec1dbc2-9e4c-45ee-8e6d-368630acc87f" />
 
+# [Poulaillers](https://github.com/arnaudrco/exemples/wiki/Poulailler) avec Nathan et Lucas
+
+Bravo à nos deux étudiants !
+
+<img width="439" height="385" alt="image" src="https://github.com/user-attachments/assets/baa1eae2-1862-4341-aaf7-559ebfa62f77" />
 
 # References
 
