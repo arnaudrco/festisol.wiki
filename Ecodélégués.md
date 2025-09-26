@@ -1,5 +1,10 @@
 # Actions Ecodélégués Orsay
 
+[Objet tout fait sur internet](https://www.thingiverse.com/thing:900979)
+
+<img width="325" height="326" alt="image" src="https://github.com/user-attachments/assets/af2a27f5-af80-4757-b769-711e59c69ccb" />
+
+
 vers d'autres actions avec les Ecodélégués d'Orsay
 
 Nous avons au repair café la visite d'éco délégués de Blaise Pascal encadrés par une enseignante.
