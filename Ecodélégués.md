@@ -4,6 +4,11 @@
 
 # Actions Ecodélégués Orsay
 
+notre nouvelle petite imprimante 
+
+<img width="350" height="419" alt="image" src="https://github.com/user-attachments/assets/aa3e6543-d763-4bd8-bbbc-b40490209447" />
+
+
 ## réparer en 3D
 
 Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D)[ Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D),
