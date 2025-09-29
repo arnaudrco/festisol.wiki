@@ -37,7 +37,7 @@ Premier retour de l'imprimante miniature TINA 2 qui restera aux Muses
 
 Les logiciels de construction de pièce (modeleur) et interface vers imprimante (trancheur) sont préinstallés sur les PC portables des Muses
 
-
+<img width="514" height="441" alt="image" src="https://github.com/user-attachments/assets/465cc0d9-2ae8-4e44-a917-1b57dd5aae25" />
 
 # Actions Ecodélégués Orsay
 
