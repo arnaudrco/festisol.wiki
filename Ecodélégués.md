@@ -1,5 +1,42 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+# Animation du 8 octobre 2025
+
+13h30  Blaise Pascal
+
+Gilles + AR
+salle SVT de Blaise Pascal
+tour de table
+présentation RCO modestement intitulée "réparer le monde"
+départ pour les Muses
+
+14h30 17h00 aux Muses
+
+Laurent : peux-tu amener ton transfo basse tension pour montrer un test en mode XY ?
+Manuel : peux-tu amener le PC "azerty" ?
+j'apporte un oscillo 100 MHZ, une voiture jouet réparée, deux multimètres
+
+Animation  pour élèves
+
+* L’accueil et le point café, tour des réparateurs
+* Tour des placards avec les tiroirs classement pour les composants et tous nos appareils comme le poste à soudure, la soudure à point et nos appareils de labo "maison"
+* La réparation des vélos (très demandée) et autres suivants souhait des élèves
+
+Des ateliers :
+
+* couture ornementale
+* animation multimètre sur une réparation électrique en basse tension
+* animation oscilloscope avec un générateur XY éventuelle
+* impression 3D pour une attache de rambarde éventuelle
+
+Premier retour de l'imprimante miniature TINA 2 qui restera aux Muses
+
+* très simple, pas de chauffage de plateau, mais un socle magnétique avec adhésif 3M qui s'enlève facilement
+* réglage automatique de la distance buse/plateau
+* buse, tube pour filament et 3M de rechange fournis
+
+Les logiciels de construction de pièce (modeleur) et interface vers imprimante (trancheur) sont préinstallés sur les PC portables des Muses
+
 
 
 # Actions Ecodélégués Orsay
