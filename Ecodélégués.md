@@ -52,7 +52,7 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 <img width="325" height="326" alt="image" src="https://github.com/user-attachments/assets/af2a27f5-af80-4757-b769-711e59c69ccb" />
 
-Electronique de la TINA 2. On devrait pouvoir ajouter l'option chauffante avec la prise TEMP2 à droite. la TINA d'occasion m'a donné un peu de mal ( 2 buses bouchées, galet d'entrainement du filament encrasé, papier 3M gongolé ..). Mais cela vaut le coup !
+Electronique de la TINA 2. la TINA d'occasion m'a donné un peu de mal ( 2 buses bouchées, galet d'entrainement du filament encrasé, papier 3M gondolé ..). Mais cela vaut le coup !
 
 Quelques filaments de couleur
 
@@ -68,6 +68,7 @@ Les logiciels de construction de pièce (modeleur) et interface vers imprimante 
 
 <img width="514" height="441" alt="image" src="https://github.com/user-attachments/assets/465cc0d9-2ae8-4e44-a917-1b57dd5aae25" />
 
+https://github.com/weedo3d/Tina2Upgradefirmware/tree/main/Release/V1.2.0
 
 ## apprendre à tout réparer avec les Ecodélégués d'Orsay
 
