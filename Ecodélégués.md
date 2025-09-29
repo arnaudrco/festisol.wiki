@@ -35,17 +35,6 @@ Premier retour de l'imprimante miniature TINA 2 qui restera aux Muses
 * réglage automatique de la distance buse/plateau
 * buse, tube pour filament et 3M de rechange fournis
 
-changement de buse
-
-<img width="776" height="572" alt="image" src="https://github.com/user-attachments/assets/1d794926-8eb2-45c3-a098-54dbcab80faa" />
-
-
-Les logiciels de construction de pièce (modeleur) et interface vers imprimante (trancheur) sont préinstallés sur les PC portables des Muses
-
-<img width="514" height="441" alt="image" src="https://github.com/user-attachments/assets/465cc0d9-2ae8-4e44-a917-1b57dd5aae25" />
-
-
-
 # Actions Ecodélégués Orsay
 
 notre nouvelle petite imprimante 
@@ -69,6 +58,15 @@ Quelques filaments de couleur
 
 <img width="869" height="533" alt="image" src="https://github.com/user-attachments/assets/b9944e6a-7382-44af-90a0-4c8e9914f97f" />
 
+### changement de buse
+
+<img width="776" height="572" alt="image" src="https://github.com/user-attachments/assets/1d794926-8eb2-45c3-a098-54dbcab80faa" />
+
+### nouveau logiciel
+
+Les logiciels de construction de pièce (modeleur) et interface vers imprimante (trancheur) sont préinstallés sur les PC portables des Muses
+
+<img width="514" height="441" alt="image" src="https://github.com/user-attachments/assets/465cc0d9-2ae8-4e44-a917-1b57dd5aae25" />
 
 
 ## apprendre à tout réparer avec les Ecodélégués d'Orsay
