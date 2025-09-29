@@ -65,7 +65,10 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 Electronique de la TINA 2. On devrait pouvoir ajouter l'option chauffante avec la prise TEMP2 à droite. la TINA d'occasion m'a donné un peu de mal ( 2 buses bouchées, galet d'entrainement du filament encrasé, papier 3M gongolé ..). Mais cela vaut le coup !
 
-<img width="876" height="748" alt="image" src="https://github.com/user-attachments/assets/01efcd22-1e14-48e3-9109-8de78f5e89f2" />
+Quelques filaments de couleur
+
+<img width="869" height="533" alt="image" src="https://github.com/user-attachments/assets/b9944e6a-7382-44af-90a0-4c8e9914f97f" />
+
 
 
 ## apprendre à tout réparer avec les Ecodélégués d'Orsay
