@@ -56,6 +56,11 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 <img width="325" height="326" alt="image" src="https://github.com/user-attachments/assets/af2a27f5-af80-4757-b769-711e59c69ccb" />
 
+Electronique de la TINA 2. On devrait pouvoir ajouter l'option chauffante avec la prise TEMP2 à droite. la TINA d'occasion m'a donné un peu de mal ( 2 buses bouchées, galet d'entrainement du filament encrasé, papier 3M gongolé ..). Mais cela vaut le coup !
+
+<img width="876" height="748" alt="image" src="https://github.com/user-attachments/assets/01efcd22-1e14-48e3-9109-8de78f5e89f2" />
+
+
 ## apprendre à tout réparer avec les Ecodélégués d'Orsay
 
 Nous avons au repair café la visite d'éco délégués de Blaise Pascal encadrés par une enseignante.
