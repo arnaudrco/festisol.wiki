@@ -113,6 +113,11 @@ Par Nathalie Nabli, professeure de SVT et coordinatrice du projet
 
 Le projet auquel nous participons avec les lycéens c'est "troque ton froc", pour lutter contre la fast-fashion. Ils récupèrent des vêtements, on les répare et "customize", on cache les marques par des broderies ou tissus appliqué. Ensuite ils font une grande séance de troc : on apporte des vêtements qu'on ne met plus pour les échanger contre ceux customisés. Cela permet de varier sa garde robe sans alourdir le bilan carbone. On a commencé en 2025, et les idées évoluent : dans l'air, récupérer les tissus en bon état des vêtements trop abîmés pour coudre des choses nouvelles, ou bien les couper en lanière pour faire du tissage ou des pelotes qu'ils pourront crocheter (souvent pour faire des paniers)...
 
+# [Ruche connectée](https://github.com/arnaudrco/exemples/wiki/Ruche-connect%C3%A9e)
+
+<img width="687" height="758" alt="image" src="https://github.com/user-attachments/assets/488fdf42-9876-46a3-9335-87f8f95ab92c" />
+
+
 # Piège pour frelons asiatiques
 
 Les frelons asiatiques sont nombreux à Blaise Pascal. En adoptant un vol stationnaire à l'entrée des ruches, le frelon asiatique stresse les abeilles, les empêchant de collecter efficacement le pollen et le nectar nécessaires à la survie de la colonie, surtout en hiver. Les ruches isolées et celles situées en zone urbaine sont les plus vulnérables.
