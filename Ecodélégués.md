@@ -51,6 +51,8 @@ Quelques filaments de couleur
 
 <img width="869" height="533" alt="image" src="https://github.com/user-attachments/assets/b9944e6a-7382-44af-90a0-4c8e9914f97f" />
 
+Nous n'avons pas beaucoup de place pour stocker et nos placards sont pleins ; les imprimantes sont couteuses et souvent volumineuses ; pourquoi ne pas prendre une ancienne imprimante [jouet](https://github.com/arnaudrco/festisol/wiki/Imprimante-3D-jouet-TINA2) et la remettre à neuf ? 
+
 
 
 ## apprendre à tout réparer avec les Ecodélégués d'Orsay
