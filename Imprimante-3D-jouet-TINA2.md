@@ -34,5 +34,28 @@ https://github.com/weedo3d/TINA2firmware/tree/main/Release/V2.16.0
 
 <img width="514" height="441" alt="image" src="https://github.com/user-attachments/assets/465cc0d9-2ae8-4e44-a917-1b57dd5aae25" />
 
+# Reference
+
+L'imprimante a du potentiel mais je galère pour la régler; faut-il mettre un plateau chauffant comme la TINA2s ? j'ai contacté [Ambroise](https://www.reppersdelight.spacymen.com/index.php?) 
+
+Pas besoin d'ajouter un plateau chauffant.J'ai énormément travaillé sur ce modèle dont j'ai hacké le firmware.Je la connais par cœur et je pourrais te la régler.Mon blog [ici](https://www.reppersdelight.spacymen.com/index.php?) avec pas mal de taf consacré à cette imprimante
+
+
+1. [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
+1. [Escape game](#escape-game--escape-game)
+1. [Reparation de cymbales électroniques](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
+1. [Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
+1. [Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
+1. [Boite à outils pour construire les jouets](https://github.com/anumby-source/jouets/wiki#%C3%A9tape-1--la-bo%C3%AEte-%C3%A0-outils)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+1. [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+
+
+
+
+
 
 
