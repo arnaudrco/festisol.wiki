@@ -54,6 +54,7 @@ L'imprimante a du potentiel mais je galère pour la régler; faut-il mettre un p
 
 Pas besoin d'ajouter un plateau chauffant.J'ai énormément travaillé sur ce modèle dont j'ai hacké le firmware.Je la connais par cœur et je pourrais te la régler.Mon blog [ici](https://www.reppersdelight.spacymen.com/index.php?) avec pas mal de taf consacré à cette imprimante
 
+https://www.reppersdelight.spacymen.com/index.php?category/Weedo
 
 1. [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
