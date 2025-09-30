@@ -34,7 +34,17 @@ https://github.com/weedo3d/TINA2firmware/tree/main/Release/V2.16.0
 
 <img width="514" height="441" alt="image" src="https://github.com/user-attachments/assets/465cc0d9-2ae8-4e44-a917-1b57dd5aae25" />
 
-# Reference
+## Ventilateur
+
+<img width="1265" height="1265" alt="image" src="https://github.com/user-attachments/assets/9f5f1cf5-fe19-4da3-a9cf-3f4d44fafcd7" />
+
+Sur [thingiverse](https://www.thingiverse.com/thing:6652893)
+
+
+<img width="350" height="279" alt="image" src="https://github.com/user-attachments/assets/c1984ed3-3c1f-4c9e-81e0-4b1ce93d40f1" />
+
+
+# Référence
 
 L'imprimante a du potentiel mais je galère pour la régler; faut-il mettre un plateau chauffant comme la TINA2s ? j'ai contacté [Ambroise](https://www.reppersdelight.spacymen.com/index.php?) 
 
