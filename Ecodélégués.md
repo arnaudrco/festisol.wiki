@@ -47,8 +47,6 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 <img width="325" height="326" alt="image" src="https://github.com/user-attachments/assets/af2a27f5-af80-4757-b769-711e59c69ccb" />
 
-Electronique de la TINA 2. la TINA d'occasion m'a donné un peu de mal ( 2 buses bouchées, galet d'entrainement du filament encrasé, papier 3M gondolé ..). Mais cela vaut le coup !
-
 Quelques filaments de couleur
 
 <img width="869" height="533" alt="image" src="https://github.com/user-attachments/assets/b9944e6a-7382-44af-90a0-4c8e9914f97f" />
