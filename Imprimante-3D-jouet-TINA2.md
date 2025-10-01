@@ -28,11 +28,13 @@ notre nouvelle petite imprimante
 
 ## nouveau logiciel
 
-Les logiciels de construction de pièce (modeleur) et interface vers imprimante (trancheur) sont préinstallés sur les PC portables des Muses
+Les logiciels de construction de pièce (modeleur) et interface vers imprimante (trancheur) sont préinstallés sur les PC portables des Muses. Pour le micro logiciel (firmware) de l'imprimante :
 
 https://github.com/weedo3d/Tina2Upgradefirmware/tree/main/Release/V1.2.0
 
 https://github.com/weedo3d/TINA2firmware/tree/main/Release/V2.16.0
+
+Logiciel Ambroise à tester
 
 ## Électronique de la TINA 2. 
 
@@ -44,9 +46,9 @@ https://github.com/weedo3d/TINA2firmware/tree/main/Release/V2.16.0
 
 Sur [thingiverse](https://www.thingiverse.com/thing:6652893)
 
-
 <img width="350" height="279" alt="image" src="https://github.com/user-attachments/assets/c1984ed3-3c1f-4c9e-81e0-4b1ce93d40f1" />
 
+Ventilateur Ambroise à tester
 
 # Référence
 
