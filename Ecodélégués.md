@@ -1,5 +1,27 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+
+# Défilé de vêtements récupérés façon Frida Kahlo
+
+"Peut on faire des boutons avec des formes fantaisie, ou mieux : comme des perles avec un trou assez gros pour passer un fil à broder ou un brin de laine, ils pourraient servir comme cœur de fleur dans le projet des lycéens. Ils veulent récupérer customiser certains vêtements récupérés façon Frida Kahlo, on va sans doute faire beaucoup de fleurs... défilé en vue !"
+
+ il faut faire des essais et regarder les fils ( Gilles ton PETG au lieu du filament PLA )  : il suffit de quelques minutes pour l'imprimer pour un petit objet ; j'ai trouvé un concepteur hier prêt à nous aider : perles fleurs, et le défilé Frida Kahlo
+
+## boutons simples
+
+plein d'idées sur https://www.thingiverse.com et les élèves vont certainement en avoir aussi !
+
+<img width="331" height="213" alt="image" src="https://github.com/user-attachments/assets/42dcefd5-a843-4488-a368-cf0e608d9308" />
+
+## boutons plus compliqués
+
+<img width="264" height="137" alt="image" src="https://github.com/user-attachments/assets/aceeaf17-7801-4161-8820-8a2bd216eecd" />
+
+## décorations
+
+<img width="291" height="227" alt="image" src="https://github.com/user-attachments/assets/1322bfe5-25dd-439a-89e1-881f93d005fd" />
+
+
 # Animation du 8 octobre 2025
 
 13h30  Blaise Pascal
