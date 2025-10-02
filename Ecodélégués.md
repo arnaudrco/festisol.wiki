@@ -189,19 +189,23 @@ Avec ANUMBY piège à [moustiques](https://github.com/arnaudrco/exemples/wiki/Pi
 
 # Jouets
 
+Cette [batterie-de-5-cymbales](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets#reparation-dune-batterie-de-5-cymbales) était laissée à l'abandon ; sans le console dédiée, impossible de jouer ; elle a été réparée
+
+<img width="496" height="591" alt="image" src="https://github.com/user-attachments/assets/0c8d3183-6321-48f5-a783-f03bdb3527e1" />
+
+Une magnifique [Mini-Austin-avec-batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb) introuvable ; la batterie 6V a été remplacé par un boitier avec 4 batteries 18650 et elle est repartie
+
 Ne jetez plus les jouets ! Pour [LUDOMAT](https://github.com/arnaudrco/visio/wiki/Animations-2025#ludomath), avec le service des Sports de la ville d'Orsay, nous avions réparé des jouets et préparé des animations dans les écoles
 
 [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 
+[Jouets-amusants](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants) 
 
-
-Jouets-amusants https://github.com/arnaudrco/exemples/wiki/Jouets-amusants
-
-Jeux-anciens https://github.com/arnaudrco/exemples/wiki/Jeux-anciens
+[Jeux-anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens) 
 
 Grave-Digger https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
 
-Mini-Austin-avec-batterie-plomb https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb
+
 
 
 
