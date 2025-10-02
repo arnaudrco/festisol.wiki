@@ -5,8 +5,6 @@
 
 "Peut on faire des boutons avec des formes fantaisie, ou mieux : comme des perles avec un trou assez gros pour passer un fil à broder ou un brin de laine, ils pourraient servir comme cœur de fleur dans le projet des lycéens. Ils veulent récupérer customiser certains vêtements récupérés façon Frida Kahlo, on va sans doute faire beaucoup de fleurs... défilé en vue !"
 
- il faut faire des essais et regarder les fils ( Gilles ton PETG au lieu du filament PLA )  : il suffit de quelques minutes pour l'imprimer pour un petit objet ; j'ai trouvé un concepteur hier prêt à nous aider : perles fleurs, et le défilé Frida Kahlo
-
 ## boutons simples
 
 plein d'idées sur https://www.thingiverse.com et les élèves vont certainement en avoir aussi !
@@ -21,6 +19,7 @@ plein d'idées sur https://www.thingiverse.com et les élèves vont certainement
 
 <img width="291" height="227" alt="image" src="https://github.com/user-attachments/assets/1322bfe5-25dd-439a-89e1-881f93d005fd" />
 
+ il faut faire des essais et regarder les fils ( Gilles ton PETG au lieu du filament PLA )  : il suffit de quelques minutes pour imprimer un petit objet ; nous avons un concepteur hier prêt à nous aider : perles fleurs, et le défilé Frida Kahlo
 
 # Animation du 8 octobre 2025
 
