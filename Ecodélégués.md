@@ -187,6 +187,22 @@ Avec ANUMBY piège à [moustiques](https://github.com/arnaudrco/exemples/wiki/Pi
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/3255439d-c539-45fe-a5fe-5b0c6f9e4e96" />
 
+# Jouets
+
+Ne jetez plus les jouets ! Pour [LUDOMAT](https://github.com/arnaudrco/visio/wiki/Animations-2025#ludomath), avec le service des Sports de la ville d'Orsay, nous avions réparé des jouets et préparé des animations dans les écoles
+
+[Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+
+
+
+Jouets-amusants https://github.com/arnaudrco/exemples/wiki/Jouets-amusants
+
+Jeux-anciens https://github.com/arnaudrco/exemples/wiki/Jeux-anciens
+
+Grave-Digger https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
+
+Mini-Austin-avec-batterie-plomb https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb
+
 
 
 1. [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
