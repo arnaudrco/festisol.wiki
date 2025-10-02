@@ -203,11 +203,10 @@ Ne jetez plus les jouets ! Pour [LUDOMAT](https://github.com/arnaudrco/visio/wik
 
 [Jeux-anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens) 
 
-Grave-Digger https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
+<img width="733" height="202" alt="image" src="https://github.com/user-attachments/assets/811a0327-ac04-4013-bd46-bc97431ca5f1" />
 
 
-
-
+Un jouet sans télécommande [Grave-Digger](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ? transformé avec une télécommande de TV! 
 
 1. [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
