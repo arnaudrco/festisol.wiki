@@ -3,8 +3,8 @@
 # Réparation de jouets
 
 Le tractopelle filaire était mis au rebut. Micro contrôleur esp 2€ et télécommande IR de récupération
-<img width="305" height="154" alt="image" src="https://github.com/user-attachments/assets/4e993662-7747-4d55-8016-1b64e125bf1f" />
 
+<img width="305" height="154" alt="image" src="https://github.com/user-attachments/assets/01b81a9b-5a3c-4347-87a3-eff89314d680" />
 
 
 Cette [batterie-de-5-cymbales](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets#reparation-dune-batterie-de-5-cymbales) était laissée à l'abandon ; sans le console dédiée, impossible de jouer ; elle a été réparée
