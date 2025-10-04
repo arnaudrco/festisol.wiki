@@ -4,6 +4,28 @@
 
 Le tractopelle filaire était mis au rebut. Micro contrôleur esp 2€ et télécommande IR de récupération
 
+<img width="305" height="154" alt="image" src="https://github.com/user-attachments/assets/5e9e5dfa-b031-4311-b79c-0e36677a1f8d" />
+
+
+Cette [batterie-de-5-cymbales](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets#reparation-dune-batterie-de-5-cymbales) était laissée à l'abandon ; sans le console dédiée, impossible de jouer ; elle a été réparée
+
+<img width="496" height="591" alt="image" src="https://github.com/user-attachments/assets/0c8d3183-6321-48f5-a783-f03bdb3527e1" />
+
+Une magnifique [Mini-Austin-avec-batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb) introuvable ; la batterie 6V a été remplacé par un boitier avec 4 batteries 18650 et elle est repartie
+
+Ne jetez plus les jouets ! Pour [LUDOMAT](https://github.com/arnaudrco/visio/wiki/Animations-2025#ludomath), avec le service des Sports de la ville d'Orsay, nous avions réparé des jouets et préparé des animations dans les écoles
+
+[Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+
+[Jouets-amusants](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants) 
+
+[Jeux-anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens) 
+
+<img width="733" height="202" alt="image" src="https://github.com/user-attachments/assets/811a0327-ac04-4013-bd46-bc97431ca5f1" />
+
+
+Un jouet sans télécommande [Grave-Digger](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ? transformé avec une télécommande de TV! 
+
 <img width="429" height="357" alt="image" src="https://github.com/user-attachments/assets/c8cf4557-3aaf-4095-9908-a7521136560d" />
 
 # Défilé de vêtements récupérés façon Frida Kahlo
@@ -192,26 +214,6 @@ Avec ANUMBY piège à [moustiques](https://github.com/arnaudrco/exemples/wiki/Pi
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/3255439d-c539-45fe-a5fe-5b0c6f9e4e96" />
 
-# Jouets
-
-Cette [batterie-de-5-cymbales](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets#reparation-dune-batterie-de-5-cymbales) était laissée à l'abandon ; sans le console dédiée, impossible de jouer ; elle a été réparée
-
-<img width="496" height="591" alt="image" src="https://github.com/user-attachments/assets/0c8d3183-6321-48f5-a783-f03bdb3527e1" />
-
-Une magnifique [Mini-Austin-avec-batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb) introuvable ; la batterie 6V a été remplacé par un boitier avec 4 batteries 18650 et elle est repartie
-
-Ne jetez plus les jouets ! Pour [LUDOMAT](https://github.com/arnaudrco/visio/wiki/Animations-2025#ludomath), avec le service des Sports de la ville d'Orsay, nous avions réparé des jouets et préparé des animations dans les écoles
-
-[Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
-
-[Jouets-amusants](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants) 
-
-[Jeux-anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens) 
-
-<img width="733" height="202" alt="image" src="https://github.com/user-attachments/assets/811a0327-ac04-4013-bd46-bc97431ca5f1" />
-
-
-Un jouet sans télécommande [Grave-Digger](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ? transformé avec une télécommande de TV! 
 
 1. [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 1. [Festisol 2022](https://github.com/arnaudrco/festisol/wiki/Festisol-2022)
