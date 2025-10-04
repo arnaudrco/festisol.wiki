@@ -2,6 +2,8 @@
 
 # Réparation de jouets
 
+Le tractopelle filaire était mis au rebut. Micro contrôleur esp 2€ et télécommande IR de récupération
+
 <img width="429" height="357" alt="image" src="https://github.com/user-attachments/assets/c8cf4557-3aaf-4095-9908-a7521136560d" />
 
 # Défilé de vêtements récupérés façon Frida Kahlo
