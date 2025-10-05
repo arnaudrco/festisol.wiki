@@ -4,8 +4,7 @@
 
 Le tractopelle filaire était mis au rebut. Micro contrôleur esp 2€ et télécommande IR de récupération
 
-<img width="305" height="154" alt="image" src="https://github.com/user-attachments/assets/01b81a9b-5a3c-4347-87a3-eff89314d680" />
-
+<img width="429" height="357" alt="image" src="https://github.com/user-attachments/assets/c8cf4557-3aaf-4095-9908-a7521136560d" />
 
 Cette [batterie-de-5-cymbales](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets#reparation-dune-batterie-de-5-cymbales) était laissée à l'abandon ; sans le console dédiée, impossible de jouer ; elle a été réparée
 
@@ -25,8 +24,6 @@ Ne jetez plus les jouets ! Pour [LUDOMAT](https://github.com/arnaudrco/visio/wik
 
 
 Un jouet sans télécommande [Grave-Digger](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger) ? transformé avec une télécommande de TV! 
-
-<img width="429" height="357" alt="image" src="https://github.com/user-attachments/assets/c8cf4557-3aaf-4095-9908-a7521136560d" />
 
 # Défilé de vêtements récupérés façon Frida Kahlo
 
