@@ -10,7 +10,7 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 nous allons ajouter cette pièce
 
-<img width="669" height="475" alt="image" src="https://github.com/user-attachments/assets/c791197a-4d2f-46fd-949f-7cc6def3d22f" />
+<img width="669" height="475" alt="image" src="https://github.com/user-attachments/assets/b76cd22c-77a0-4853-aab1-e8359436078d" />
 
 démontage 
 
