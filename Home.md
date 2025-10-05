@@ -6,6 +6,8 @@ De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wi
 
 # Réparation de jouets
 
+Activités à lire sur [Ecodélégués](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
+
 <img width="725" height="377" alt="image" src="https://github.com/user-attachments/assets/0bcd8ee9-3b40-4d5f-a202-734417485f56" />
 
 
