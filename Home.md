@@ -4,6 +4,11 @@
 
 De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires), la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets), festival [Festisol](https://github.com/arnaudrco/festisol/wiki/Festisol-2022) ...
 
+# Réparation de jouets
+
+<img width="725" height="377" alt="image" src="https://github.com/user-attachments/assets/0bcd8ee9-3b40-4d5f-a202-734417485f56" />
+
+
 # festival solidarité et activités MJC Orsay
 
 ![image](https://user-images.githubusercontent.com/90700891/235116195-f4ccb769-bd78-42c6-afd0-ca8d05964f85.png)
