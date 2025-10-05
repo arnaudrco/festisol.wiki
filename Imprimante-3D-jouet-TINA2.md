@@ -6,6 +6,21 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) préparer des animations pour les [Ecodélégués](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s) 
 
+# Amélioration de l'imprimante
+
+nous allons ajouter cette pièce
+
+<img width="669" height="475" alt="image" src="https://github.com/user-attachments/assets/c791197a-4d2f-46fd-949f-7cc6def3d22f" />
+
+démontage 
+
+<img width="669" height="475" alt="image" src="https://github.com/user-attachments/assets/e10133bb-7f8c-42e4-9a9b-366124ac355b" />
+
+merci Ambroise pour la [video](https://www.reppersdelight.spacymen.com/public/RD_images/Tina2_Protection_removal_480.mp4)
+
+
+
+
 
 # Imprimante 3D TINA 2
 
