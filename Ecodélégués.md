@@ -2,6 +2,8 @@
 
 # [Pièges](https://github.com/arnaudrco/exemples/wiki/Pi%C3%A8ge-%C3%A0-moustiques) artisanaux
 
+Pour les moustiques suivre [ICI](https://github.com/arnaudrco/exemples/wiki/Pi%C3%A8ge-%C3%A0-moustiques) La lutte contr les frelons asiatiques est rude. Ils restent en stationnaire devant la ruche pour s'en régaler. Il faut aussi que le piège soit sélectif et ne pas tuer tous les insectes. Mais des apiculteurs nous conseillent !
+
 <img width="553" height="746" alt="image" src="https://github.com/user-attachments/assets/2359d3dd-f281-44b0-b70b-f7f1c98adde2" />
 
 
