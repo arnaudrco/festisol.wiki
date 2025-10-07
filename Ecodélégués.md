@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+# Plan salle des Muses
+
+<img width="707" height="584" alt="image" src="https://github.com/user-attachments/assets/8f94467b-6f9a-4b43-b61f-f2ac30063f1b" />
+
+
 # [Pièges](https://github.com/arnaudrco/exemples/wiki/Pi%C3%A8ge-%C3%A0-moustiques) artisanaux
 
 Pour les moustiques suivre [ICI](https://github.com/arnaudrco/exemples/wiki/Pi%C3%A8ge-%C3%A0-moustiques) La lutte contr les frelons asiatiques est rude. Ils restent en stationnaire devant la ruche pour s'en régaler. Il faut aussi que le piège soit sélectif et ne pas tuer tous les insectes. Mais des apiculteurs nous conseillent !
