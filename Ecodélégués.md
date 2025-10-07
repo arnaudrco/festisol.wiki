@@ -12,7 +12,7 @@ suivi des réparations KAWAPP
 Vélo :
 outillage
 valise vélo
-démonter c'est la moitié de la réparation !
+démonter c'est à moitiée réparer !
 
 <img width="707" height="584" alt="image" src="https://github.com/user-attachments/assets/8f94467b-6f9a-4b43-b61f-f2ac30063f1b" />
 
