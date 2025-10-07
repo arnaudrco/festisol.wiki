@@ -2,6 +2,18 @@
 
 # Plan salle des Muses
 
+
+Accueil : 
+
+avec raisin chocolat, gâteau
+importante de la convivialité du café de repair café
+suivi des réparations KAWAPP
+
+Vélo :
+outillage
+valise vélo
+démonter c'est la moitié de la réparation !
+
 <img width="707" height="584" alt="image" src="https://github.com/user-attachments/assets/8f94467b-6f9a-4b43-b61f-f2ac30063f1b" />
 
 
