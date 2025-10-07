@@ -55,6 +55,8 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) Table ronde Salle des Muses samedi 25 octobre 2025 15h 17h "impression 3D pour réparer" [inscription](https://framadate.org/paGajQICk9F5tfXH)
 
+<img width="491" height="506" alt="image" src="https://github.com/user-attachments/assets/d0e5cf2e-6e32-4c90-babe-e485405eabf2" />
+
 "Peut on faire des boutons avec des formes fantaisie, ou mieux : comme des perles avec un trou assez gros pour passer un fil à broder ou un brin de laine, ils pourraient servir comme cœur de fleur dans le projet des lycéens. Ils veulent récupérer customiser certains vêtements récupérés façon Frida Kahlo, on va sans doute faire beaucoup de fleurs... défilé en vue !"
 
 ## boutons simples
