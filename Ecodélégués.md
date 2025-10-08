@@ -2,7 +2,7 @@
 
 # Stand Accueil
 
-<img width="651" height="336" alt="image" src="https://github.com/user-attachments/assets/876bdcd2-bda8-492c-988c-8464661a3268" />
+<img width="571" height="301" alt="image" src="https://github.com/user-attachments/assets/30737963-853f-4875-83a6-7aa0f439ad53" />
 
 # Stand 3D
 
