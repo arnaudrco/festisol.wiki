@@ -8,9 +8,14 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 # Amélioration de l'imprimante
 
-nous allons ajouter cette pièce
+<img width="535" height="501" alt="image" src="https://github.com/user-attachments/assets/353e5c6b-5440-44ae-9bad-b8d4492eb381" />
 
-<img width="669" height="475" alt="image" src="https://github.com/user-attachments/assets/b76cd22c-77a0-4853-aab1-e8359436078d" />
+
+Le matériel informatique se périme vite. Notre imprimante [TINA](https://github.com/arnaudrco/festisol/wiki/Imprimante-3D-jouet-TINA2) avait besoin de réglage ; même une "vieille" imprimante 3D de 2 ans qui n'est plus commercialisée se répare ! Ambroise l'a démontée et nous allons remonter un nouveau ventilateur !
+
+nous allons ajouter une pièce
+
+
 
 démontage 
 
