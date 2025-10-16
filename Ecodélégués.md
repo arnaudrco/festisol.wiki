@@ -8,9 +8,12 @@ voir un "signal" n'est pas facile ; les notions de tension et de courant sont ab
 
 <img width="460" height="608" alt="image" src="https://github.com/user-attachments/assets/ece97fd2-eb8f-4469-b53c-19d2e9086ee4" />
 
-Pour un signal qui ne fait que "bouger" c'est
+Pour un signal qui ne fait que "bouger" c'est possible avec un oscilloscope
 
 https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls
+
+<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/ba5e8b10-58ab-4864-adf8-b4f960249152" />
+
 
 # Stand Accueil
 
