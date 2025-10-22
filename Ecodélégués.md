@@ -4,6 +4,8 @@
 
 ## électricité
 
+A lire ici pour fabriquer des [générateurs-de-signaux](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures#g%C3%A9n%C3%A9rateur-de-signaux)
+
 voir un "signal" n'est pas facile ; les notions de tension et de courant sont abordées au Collège ; avec un multimètre la tension sert à détecter si les piles fonctionnent ; le courant qui passe sert à détecter une panne due à une coupure
 
 <img width="460" height="608" alt="image" src="https://github.com/user-attachments/assets/ece97fd2-eb8f-4469-b53c-19d2e9086ee4" />
