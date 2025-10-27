@@ -2,7 +2,7 @@
 
 # Harpes à frelons
 
-Lutons contre le frelons asiatiques ; "[les Amis des Abeilles du Val d’Oise](https://www.abeilles95.fr/)" sont très actifs et proposent de nombreuses solutions de protection contre le FA sur leur site. ( La version avec punaise isolante est peut être plus sensible que d'autres au défauts d'isolement en ambiance humide...).
+Luttons contre le frelons asiatiques ; "[les Amis des Abeilles du Val d’Oise](https://www.abeilles95.fr/)" sont très actifs et proposent de nombreuses solutions de protection contre le FA sur leur site. ( La version avec punaise isolante est peut être plus sensible que d'autres au défauts d'isolement en ambiance humide...).
 
 ## [academie-du-recyclage](https://academie-du-recyclage.fr/Realisation-de-harpes-anti-frelons) 
 
