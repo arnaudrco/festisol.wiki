@@ -32,7 +32,7 @@ pour info le homing Z ne se fait plus en haut avec à la pièce que tu as imprim
 à la place il se fait désormais en bas via le capteur. C'est plus logique...
 
 ## plateau magnetique
-e coin abimé doit être placé à l'avant-droit
+Coin abimé doit être placé à l'avant-droit
 veiller à bien placer le plateau sans qu'il ne dépasse d'aucun coté
 
 ## bouton / encodeur rotatif
