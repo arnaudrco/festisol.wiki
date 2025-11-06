@@ -6,6 +6,37 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) préparer des animations pour les [Ecodélégués](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s) avec notre imprimante jouet [TINA2](https://github.com/arnaudrco/festisol/wiki/Imprimante-3D-jouet-TINA2)  
 
+# Consignes
+
+NE PAS ETEINDRE SI BUSE CHAUDE 
+
+## ventilateur d'origine ne tourne pas
+grillé ? Mauvais contact ? (diagnostic à faire)
+il est encore "en place" mais débranché (ne devrais pas gêner)
+à terme il faudra le retirer s'il s'avère grillé (après diagnostic)
+
+## nouveau ventilateur installé / branché
+il y a 2 vis plus longues. Elles sont pour les 2 coins du bas.
+tourne mais a un mauvais contact
+j'ai "tordu" le fil pour essayer de maintenir le contact
+cette torsion (boucle) est maintenue par une petite attache plastique noire + vis au-dessus du ventilo
+soit remplacer le fil, soit acheter/remplacer tout le ventilo
+en attendant vérifiez régulièrement visuellement qu'il tourne (car silencieux). Il doit se mettre en marche à partir de 50°C.
+
+## nouveau firmware
+pour info le homing Z ne se fait plus en haut avec à la pièce que tu as imprimé (rouge)
+à la place il se fait désormais en bas via le capteur. C'est plus logique...
+
+## plateau magnetique
+e coin abimé doit être placé à l'avant-droit
+veiller à bien placer le plateau sans qu'il ne dépasse d'aucun coté
+
+## bouton / encodeur rotatif
+il fonctionne pas super...
+on peut faire avec mais envisagez de le remplacer si vraiment trop pénible
+
+[encodeur rotatif](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
+ 
 # Amélioration de l'imprimante
 
 <img width="535" height="501" alt="image" src="https://github.com/user-attachments/assets/353e5c6b-5440-44ae-9bad-b8d4492eb381" />
