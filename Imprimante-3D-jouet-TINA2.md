@@ -10,7 +10,8 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 NE PAS ETEINDRE SI BUSE CHAUDE 
 
-## ventilateur d'origine ne tourne pas
+## ventilateur d'origine 
+ne tourne pas
 grillé ? Mauvais contact ? (diagnostic à faire)
 il est encore "en place" mais débranché (ne devrais pas gêner)
 à terme il faudra le retirer s'il s'avère grillé (après diagnostic)
