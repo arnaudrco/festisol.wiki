@@ -11,6 +11,9 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 NE PAS ETEINDRE SI BUSE CHAUDE 
 
 ## ventilateur d'origine 
+
+<img width="613" height="363" alt="image" src="https://github.com/user-attachments/assets/c5d2142b-0fb8-41fd-9941-15409572b298" />
+
 ne tourne pas
 grillé ? Mauvais contact ? (diagnostic à faire)
 il est encore "en place" mais débranché (ne devrais pas gêner)
