@@ -10,6 +10,10 @@ Nous avons préparé 6 ateliers pour les éco délégués
 
 [3D](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-3d)
 
+[Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
+
+[Jouets](https://github.com/arnaudrco/festisol/wiki)
+
 
 # Harpes à frelons
 
