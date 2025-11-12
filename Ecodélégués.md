@@ -1,5 +1,16 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog 
 
+Nous avons préparé 6 ateliers pour les éco délégués
+
+[mesures](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-mesures)
+
+[accueil](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-accueil)
+
+[couture](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#d%C3%A9fil%C3%A9-de-v%C3%AAtements-r%C3%A9cup%C3%A9r%C3%A9s-fa%C3%A7on-frida-kahlo)
+
+[3D](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-3d)
+
+
 # Harpes à frelons
 
 Luttons contre le frelons asiatiques ; "[les Amis des Abeilles du Val d’Oise](https://www.abeilles95.fr/)" sont très actifs et proposent de nombreuses solutions de protection contre le FA sur leur site. ( La version avec punaise isolante est peut être plus sensible que d'autres au défauts d'isolement en ambiance humide...).
