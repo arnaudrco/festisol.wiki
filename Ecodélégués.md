@@ -12,7 +12,7 @@ Nous avons préparé 6 ateliers pour les éco délégués : [accueil](https://gi
 
 Les micro controleurs sont compliqués à programmer et ils seront préparés ; nous pouvons changer rapidement les paramètres sans programmation ; l'enfant repart avec sa construction.
 
-Une animation réclamée par Paul pour les autres enfants et leurs parents. Jacques : Pour un enfant de 8 ans, ce qui l'intéresse, c'est l'interaction avec l'objet, voir l'effet de ce que cela produit, repartir éventuellement avec le résultat de son expérimentation, et sur un sujet qui l'intéresse (pas forcément le bac à compost par exemple mais plus le robot ou la voiture)
+Une animation réclamée par Paul pour les autres enfants et leurs parents. Paul est très motivé et curieux de comprendre "comment ça marche" . Jacques ( son papa ) : Pour un enfant de 8 ans, ce qui l'intéresse, c'est l'interaction avec l'objet, voir l'effet de ce que cela produit, repartir éventuellement avec le résultat de son expérimentation, et sur un sujet qui l'intéresse (pas forcément le bac à compost par exemple mais plus le robot ou la voiture)
 
 
 # Atelier Vélo : Harpes à frelons
