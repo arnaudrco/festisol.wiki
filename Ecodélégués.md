@@ -2,7 +2,7 @@
 
 Nous avons préparé 6 ateliers pour les éco délégués : [accueil](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-accueil), [mesures](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-mesures), [couture](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#d%C3%A9fil%C3%A9-de-v%C3%AAtements-r%C3%A9cup%C3%A9r%C3%A9s-fa%C3%A7on-frida-kahlo), [3D](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-3d), [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo), [Jouets](https://github.com/arnaudrco/festisol/wiki)
 
-# Atelier Jouets
+# Stand Jouets
 
 ## [réparation de jouets](https://github.com/arnaudrco/festisol/wiki#r%C3%A9paration-de-jouets)
 
@@ -26,9 +26,9 @@ Proposition de Jacques : Tout ce qui interagit avec l'objet quand on l'utilise; 
 
 
 
-# Atelier Vélo : Harpes à frelons
+# Stand Vélo : Harpes à frelons
 
-L'atelier Vélo va contenir de la réparation de vélo bien sur, mais aussi une présentation de nos outils de mécanique, jeu de clés, .. avec une application pratique pour construire un bati pour la harpe à frelons !
+Le stand Vélo va contenir de la réparation de vélo bien sur, mais aussi une présentation de nos outils de mécanique, jeu de clés, .. avec une application pratique pour construire un bati pour la harpe à frelons !
 
 Luttons contre le frelons asiatiques ; "[les Amis des Abeilles du Val d’Oise](https://www.abeilles95.fr/)" sont très actifs et proposent de nombreuses solutions de protection contre le FA sur leur site. ( La version avec punaise isolante est peut être plus sensible que d'autres au défauts d'isolement en ambiance humide...).
 
