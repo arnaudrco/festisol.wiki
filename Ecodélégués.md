@@ -16,14 +16,14 @@ Une animation réclamée par Paul pour les autres enfants et leurs parents. Paul
 
 ## interactions recherchées 
 
-Tout ce qui interagit avec l'objet quand on l'utilise; cliquer sur un bouton pour allumer une lumière, voir une image quand on utilise une caméra, avoir un signal sur un circuit électronique, faire avancer un objet avec un moteur, etc ...
-
-La méthode pédagogique 
-
+méthode pédagogique 
 * démonstrative 
 * interrogative ou maïeutique 
 * active ou de découverte 
 * par l'expérimentation
+
+Proposition de Jacques : Tout ce qui interagit avec l'objet quand on l'utilise; cliquer sur un bouton pour allumer une lumière, voir une image quand on utilise une caméra, avoir un signal sur un circuit électronique, faire avancer un objet avec un moteur, etc ...
+
 
 
 # Atelier Vélo : Harpes à frelons
