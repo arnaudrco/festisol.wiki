@@ -4,6 +4,9 @@ Nous avons préparé 6 ateliers pour les éco délégués : [accueil](https://gi
 
 # Stand Jouets
 
+<img width="424" height="236" alt="image" src="https://github.com/user-attachments/assets/e020cf48-d1a3-4e7d-a532-16b3f298d7db" />
+
+
 ## [réparation de jouets](https://github.com/arnaudrco/festisol/wiki#r%C3%A9paration-de-jouets)
 
 ## [jouer avec le soleil](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
