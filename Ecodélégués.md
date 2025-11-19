@@ -69,6 +69,9 @@ Luttons contre le frelons asiatiques ; "[les Amis des Abeilles du Val d’Oise](
 
 # Stand Mesures
 
+<img width="609" height="362" alt="image" src="https://github.com/user-attachments/assets/fd93b15b-20d7-4fc3-84d9-418761a6042c" />
+
+
 ## électricité
 
 A lire ici pour fabriquer des [générateurs-de-signaux](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures#g%C3%A9n%C3%A9rateur-de-signaux)
