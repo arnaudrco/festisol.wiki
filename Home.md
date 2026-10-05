@@ -11,7 +11,7 @@ De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wi
 
 Réalisation de Laurent 
 
-Je prépare un petit bricolage électronique pour les jeunes du jeudi midi au collège mindetpur des Ulis. 
+Je prépare un petit bricolage électronique pour les jeunes du jeudi midi au collège Mondetour des Ulis. 
 
 ## Sonomètre à baregraph. 
 Je leur explique différente versions et vais en faire une 'minimum' avec un petit micro électret ky38, un lm3914 et un baregraph pour l'affichage. Là... Je regarde pour remplacer le préampli en module par un bête ampli op. Je finis le montage et leur ferai souder et mettre en boîtier avec un petit module pour charger un accu lithium. Il est prévu d'en faire plusieurs, dont un plus riche que j'avais  fait et programmé (un peu) avec eux à base d'arduino. [..] je fais donc plus dans le simpliste, avec atelier denudage et soudure...
