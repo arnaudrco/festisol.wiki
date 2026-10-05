@@ -11,6 +11,8 @@ De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wi
 
 Réalisation de Laurent 
 
+[micro](https://github.com/anumby-source/jouets/wiki/Pr%C3%A9ampli-microphone)
+
 # Réparation de jouets
 
 Activités à lire sur [Ecodélégués](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
