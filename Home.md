@@ -4,6 +4,13 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 De belles [Animation-Panneaux-solaires](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires), la [Reparation-de-jouets](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets), festival [Festisol](https://github.com/arnaudrco/festisol/wiki/Festisol-2022) ...
 
+
+# Montage avec microphone
+
+<img width="455" height="406" alt="image" src="https://github.com/user-attachments/assets/055376a1-e953-4a99-b9a4-5fac063d8521" />
+
+Réalisation de Laurent 
+
 # Réparation de jouets
 
 Activités à lire sur [Ecodélégués](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
