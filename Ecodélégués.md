@@ -6,8 +6,6 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 On ne raconte pas n'importe quoi aux enfants ! Lorsque j'ai dit que le module était à l'intérieur du haut parleur, Enzo l'a démonté pour vérifier que cela était vrai. Samoé veut faire des créations ; on peut aussi utiliser de l'osier ; les idées ont aussitôt fusé pour proposer de bonnes idées. Rishika  était assise à ma gauche  ; elle est en suivi ULIS ; c'est la première fois qu'elle parlait en classe
 
-Réaliser des guirlandes programmées avec un arduino : très facile avec des bibliothèques de neopixel ou fastLED !
-
 <img width="579" height="593" alt="image" src="https://github.com/user-attachments/assets/2e87d8be-e9aa-41c2-8ad1-9d46bfa62d1d" />
 
 montage Alain Fournier
@@ -54,7 +52,13 @@ suite des travaux
 
 <img width="937" height="694" alt="image" src="https://github.com/user-attachments/assets/8c399c6c-d837-4687-9d08-1687eed0ece9" />
 
-Lien [Animations-2026](https://github.com/arnaudrco/visio/wiki/Animations-2026#animations-avec-le-coll%C3%A8ge-alain-fournier)
+## Liens
+
+https://www.repaircafe-orsay.org/animation-jeunesse/
+
+Réaliser des guirlandes programmées avec un arduino : très facile avec des bibliothèques de neopixel ou fastLED !
+
+[Animations-2026](https://github.com/arnaudrco/visio/wiki/Animations-2026#animations-avec-le-coll%C3%A8ge-alain-fournier)
 
 # Ateliers aux Muses
 
