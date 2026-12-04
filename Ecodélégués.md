@@ -1,5 +1,51 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Ateliers au collège
+
+<img width="579" height="593" alt="image" src="https://github.com/user-attachments/assets/2e87d8be-e9aa-41c2-8ad1-9d46bfa62d1d" />
+
+montage Alain Fournier
+
+<img width="830" height="670" alt="image" src="https://github.com/user-attachments/assets/7064d03f-b5b2-42a7-b7fe-991783037a1c" />
+
+la salle en ébullition
+
+<img width="502" height="536" alt="image" src="https://github.com/user-attachments/assets/03677570-e7e1-4f01-9c57-13c50b066650" />
+
+Passionnant 
+
+<img width="729" height="477" alt="image" src="https://github.com/user-attachments/assets/ba1b86e8-60d0-4f5e-bbff-c200773452b4" />
+
+Le vélo projo avec Christophe
+
+<img width="632" height="673" alt="image" src="https://github.com/user-attachments/assets/80943533-7f80-4339-95f6-a2cbd8085c26" />
+
+montage du bornier électrique
+
+<img width="889" height="651" alt="image" src="https://github.com/user-attachments/assets/11f32cab-c71f-45ba-b2bb-5d123fe9509a" />
+
+Moteur pour allumer des LEDs
+
+<img width="865" height="583" alt="image" src="https://github.com/user-attachments/assets/8cf9faf2-c0a0-4b44-b57d-e47f34be579c" />
+
+montage fini
+
+<img width="739" height="674" alt="image" src="https://github.com/user-attachments/assets/e2bc401f-bb2a-439e-824b-30eb5594fa22" />
+
+Laurent qui anime aussi les ateliers à Mondétour est satisfait !
+
+<img width="319" height="553" alt="image" src="https://github.com/user-attachments/assets/c31b6289-a8b2-462b-a961-8a495e140e66" />
+
+## liste des travaux
+
+<img width="935" height="683" alt="image" src="https://github.com/user-attachments/assets/f44ef529-ade8-4899-a423-484c3b04ebd6" />
+
+suite des travaux
+
+<img width="937" height="694" alt="image" src="https://github.com/user-attachments/assets/8c399c6c-d837-4687-9d08-1687eed0ece9" />
+
+# Ateliers aux Muses
+
 Nous avons préparé 6 ateliers pour les éco délégués : [accueil](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-accueil), [mesures](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-mesures), [couture](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#d%C3%A9fil%C3%A9-de-v%C3%AAtements-r%C3%A9cup%C3%A9r%C3%A9s-fa%C3%A7on-frida-kahlo), [3D](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-3d), [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo), [Jouets](https://github.com/arnaudrco/festisol/wiki)
 
 # Stand Jouets
