@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Ateliers au collège
 
-## thérapie par le jeu
+## Ecologie et thérapie par le jeu
 
 On ne raconte pas n'importe quoi aux enfants ! Lorsque j'ai dit que le module était à l'intérieur du haut parleur, Enzo l'a démonté pour vérifier que cela était vrai. Samoé veut faire des créations ; on peut aussi utiliser de l'osier ; les idées ont aussitôt fusé pour proposer de bonnes idées. Rishika  était assise à ma gauche  ; elle est en suivi ULIS ; c'est la première fois qu'elle parlait en classe
 
