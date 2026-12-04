@@ -58,6 +58,8 @@ https://www.repaircafe-orsay.org/animation-jeunesse/
 
 Réaliser des guirlandes programmées avec un arduino : très facile avec des bibliothèques de neopixel ou fastLED !
 
+[Guirlande](https://github.com/anumby-source/jouets/wiki/Guirlande)
+
 [Animations-2026](https://github.com/arnaudrco/visio/wiki/Animations-2026#animations-avec-le-coll%C3%A8ge-alain-fournier)
 
 # Ateliers aux Muses
