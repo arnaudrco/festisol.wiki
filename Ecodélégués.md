@@ -36,9 +36,13 @@ Laurent qui anime aussi les ateliers à Mondétour est satisfait !
 
 <img width="319" height="553" alt="image" src="https://github.com/user-attachments/assets/c31b6289-a8b2-462b-a961-8a495e140e66" />
 
-## liste des travaux
+## Objectifs
+
+liste des travaux
 
 <img width="935" height="683" alt="image" src="https://github.com/user-attachments/assets/f44ef529-ade8-4899-a423-484c3b04ebd6" />
+
+## Ateliers à programmer
 
 suite des travaux
 
