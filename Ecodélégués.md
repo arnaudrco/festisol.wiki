@@ -44,6 +44,8 @@ suite des travaux
 
 <img width="937" height="694" alt="image" src="https://github.com/user-attachments/assets/8c399c6c-d837-4687-9d08-1687eed0ece9" />
 
+Lien [Animations-2026](https://github.com/arnaudrco/visio/wiki/Animations-2026#animations-avec-le-coll%C3%A8ge-alain-fournier)
+
 # Ateliers aux Muses
 
 Nous avons préparé 6 ateliers pour les éco délégués : [accueil](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-accueil), [mesures](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-mesures), [couture](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#d%C3%A9fil%C3%A9-de-v%C3%AAtements-r%C3%A9cup%C3%A9r%C3%A9s-fa%C3%A7on-frida-kahlo), [3D](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-3d), [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo), [Jouets](https://github.com/arnaudrco/festisol/wiki)
