@@ -4,7 +4,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 ## Ecologie et thérapie par le jeu
 
-On ne raconte pas n'importe quoi aux enfants ! Lorsque j'ai dit que le module était à l'intérieur du haut parleur, Enzo l'a démonté pour vérifier que cela était vrai. Samoé veut faire des créations ; on peut aussi utiliser de l'osier ; les idées ont aussitôt fusé pour proposer de bonnes idées. Rishika  était assise à ma gauche  ; elle est en suivi ULIS ; c'est la première fois qu'elle parlait en classe
+On ne raconte pas n'importe quoi aux enfants ! Lorsque j'ai dit que le module était à l'intérieur du haut parleur, Enzo l'a démonté pour vérifier que cela était vrai. Samoé veut faire des créations : on peut aussi utiliser de l'osier ; les idées ont aussitôt fusé pour proposer de bonnes idées. Rishika  était assise à ma gauche  ; elle est en suivi ULIS ; c'est la première fois qu'elle parlait en classe
 
 <img width="579" height="593" alt="image" src="https://github.com/user-attachments/assets/2e87d8be-e9aa-41c2-8ad1-9d46bfa62d1d" />
 
