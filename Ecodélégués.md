@@ -52,6 +52,8 @@ suite des travaux
 
 <img width="937" height="694" alt="image" src="https://github.com/user-attachments/assets/8c399c6c-d837-4687-9d08-1687eed0ece9" />
 
+Commentaire d'Anne : "Merci à vous surtout. Deux très belles séances. Des ateliers en perspective. Au collège et au repair café."
+
 ## Liens
 
 https://www.repaircafe-orsay.org/animation-jeunesse/
