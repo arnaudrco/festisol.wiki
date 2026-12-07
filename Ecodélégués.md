@@ -60,6 +60,11 @@ Commentaire d'Anne : "Merci à vous surtout. Deux très belles séances. Des ate
 
 https://www.repaircafe-orsay.org/animation-jeunesse/
 
+[Réaliser un télémètre distance de sécurité](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo-s%C3%A9curit%C3%A9)
+
+<img width="294" height="315" alt="image" src="https://github.com/user-attachments/assets/d9feb91e-cbab-4c68-a2af-c37d52ace09e" />
+
+
 Réaliser des guirlandes programmées avec un arduino : très facile avec des bibliothèques de neopixel ou fastLED !
 
 [Guirlande](https://github.com/anumby-source/jouets/wiki/Guirlande)
