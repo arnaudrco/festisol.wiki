@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Ateliers au collège
 
-<img width="325" height="278" alt="image" src="https://github.com/user-attachments/assets/606b722f-a9ee-4fd1-959a-95352ececac6" />
+<img width="325"  alt="image" src="https://github.com/user-attachments/assets/606b722f-a9ee-4fd1-959a-95352ececac6" />
 
 ## Ecologie et thérapie par le jeu
 
@@ -12,47 +12,47 @@ On ne raconte pas n'importe quoi aux enfants ! Lorsque j'ai dit que le module é
 
 montage Alain Fournier
 
-<img width="830" height="670" alt="image" src="https://github.com/user-attachments/assets/7064d03f-b5b2-42a7-b7fe-991783037a1c" />
+<img width="830"  alt="image" src="https://github.com/user-attachments/assets/7064d03f-b5b2-42a7-b7fe-991783037a1c" />
 
 la salle en ébullition
 
-<img width="502" height="536" alt="image" src="https://github.com/user-attachments/assets/03677570-e7e1-4f01-9c57-13c50b066650" />
+<img width="502" alt="image" src="https://github.com/user-attachments/assets/03677570-e7e1-4f01-9c57-13c50b066650" />
 
 Passionnant 
 
-<img width="729" height="477" alt="image" src="https://github.com/user-attachments/assets/ba1b86e8-60d0-4f5e-bbff-c200773452b4" />
+<img width="729"  alt="image" src="https://github.com/user-attachments/assets/ba1b86e8-60d0-4f5e-bbff-c200773452b4" />
 
 Le vélo projo avec Christophe
 
-<img width="632" height="673" alt="image" src="https://github.com/user-attachments/assets/80943533-7f80-4339-95f6-a2cbd8085c26" />
+<img width="632"  alt="image" src="https://github.com/user-attachments/assets/80943533-7f80-4339-95f6-a2cbd8085c26" />
 
 montage du bornier électrique
 
-<img width="889" height="651" alt="image" src="https://github.com/user-attachments/assets/11f32cab-c71f-45ba-b2bb-5d123fe9509a" />
+<img width="889"  alt="image" src="https://github.com/user-attachments/assets/11f32cab-c71f-45ba-b2bb-5d123fe9509a" />
 
 Moteur pour allumer des LEDs
 
-<img width="865" height="583" alt="image" src="https://github.com/user-attachments/assets/8cf9faf2-c0a0-4b44-b57d-e47f34be579c" />
+<img width="865"  alt="image" src="https://github.com/user-attachments/assets/8cf9faf2-c0a0-4b44-b57d-e47f34be579c" />
 
 montage fini
 
-<img width="739" height="674" alt="image" src="https://github.com/user-attachments/assets/e2bc401f-bb2a-439e-824b-30eb5594fa22" />
+<img width="739"  alt="image" src="https://github.com/user-attachments/assets/e2bc401f-bb2a-439e-824b-30eb5594fa22" />
 
 Laurent qui anime aussi les ateliers à Mondétour est satisfait !
 
-<img width="319" height="553" alt="image" src="https://github.com/user-attachments/assets/c31b6289-a8b2-462b-a961-8a495e140e66" />
+<img width="319"  alt="image" src="https://github.com/user-attachments/assets/c31b6289-a8b2-462b-a961-8a495e140e66" />
 
 ## Objectifs
 
 liste des travaux
 
-<img width="935" height="683" alt="image" src="https://github.com/user-attachments/assets/f44ef529-ade8-4899-a423-484c3b04ebd6" />
+<img width="935"  alt="image" src="https://github.com/user-attachments/assets/f44ef529-ade8-4899-a423-484c3b04ebd6" />
 
 ## Ateliers à programmer
 
 suite des travaux
 
-<img width="937" height="694" alt="image" src="https://github.com/user-attachments/assets/8c399c6c-d837-4687-9d08-1687eed0ece9" />
+<img width="937"  alt="image" src="https://github.com/user-attachments/assets/8c399c6c-d837-4687-9d08-1687eed0ece9" />
 
 Commentaire d'Anne : "Merci à vous surtout. Deux très belles séances. Des ateliers en perspective. Au collège et au repair café."
 
@@ -77,7 +77,7 @@ Nous avons préparé 6 ateliers pour les éco délégués : [accueil](https://gi
 
 # Stand Jouets
 
-<img width="424" height="236" alt="image" src="https://github.com/user-attachments/assets/e020cf48-d1a3-4e7d-a532-16b3f298d7db" />
+<img width="424"  alt="image" src="https://github.com/user-attachments/assets/e020cf48-d1a3-4e7d-a532-16b3f298d7db" />
 
 
 ## [réparation de jouets](https://github.com/arnaudrco/festisol/wiki#r%C3%A9paration-de-jouets)
