@@ -8,7 +8,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 On ne raconte pas n'importe quoi aux enfants ! Lorsque j'ai dit que le module était à l'intérieur du haut parleur, Enzo l'a démonté pour vérifier que cela était vrai. Samoé veut faire des créations : on peut aussi utiliser de l'osier ; les questions ont aussitôt fusé pour proposer de bonnes idées. Rishika  était assise à ma gauche  ; elle est en suivi ULIS ; c'est la première fois qu'elle parlait en classe
 
-<img width="579" height="593" alt="image" src="https://github.com/user-attachments/assets/2e87d8be-e9aa-41c2-8ad1-9d46bfa62d1d" />
+<img width="579" alt="image" src="https://github.com/user-attachments/assets/2e87d8be-e9aa-41c2-8ad1-9d46bfa62d1d" />
 
 montage Alain Fournier
 
@@ -62,7 +62,7 @@ https://www.repaircafe-orsay.org/animation-jeunesse/
 
 [Réaliser un télémètre distance de sécurité](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo-s%C3%A9curit%C3%A9)
 
-<img width="294" height="315" alt="image" src="https://github.com/user-attachments/assets/d9feb91e-cbab-4c68-a2af-c37d52ace09e" />
+<img width="294"  alt="image" src="https://github.com/user-attachments/assets/d9feb91e-cbab-4c68-a2af-c37d52ace09e" />
 
 
 Réaliser des guirlandes programmées avec un arduino : très facile avec des bibliothèques de neopixel ou fastLED !
