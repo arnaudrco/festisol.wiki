@@ -110,11 +110,11 @@ Luttons contre le frelons asiatiques ; "[les Amis des Abeilles du Val d’Oise](
 
 ## [academie-du-recyclage](https://academie-du-recyclage.fr/Realisation-de-harpes-anti-frelons) 
 
-<img width="400" height="533" alt="image" src="https://github.com/user-attachments/assets/d69baf6b-7a47-42b9-9834-97f0a97e8e6f" />
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/d69baf6b-7a47-42b9-9834-97f0a97e8e6f" />
 
 ## [Les Amis des Abeilles du Val-d’Oise](https://www.abeilles95.fr/?page_id=5216)
 
-<img width="658" height="409" alt="image" src="https://github.com/user-attachments/assets/388a5e0c-d438-419f-a288-877349663b57" />
+<img width="658"  alt="image" src="https://github.com/user-attachments/assets/388a5e0c-d438-419f-a288-877349663b57" />
 
 ### références
 
@@ -157,23 +157,23 @@ Pour un signal qui ne fait que "bouger" c'est possible avec un oscilloscope
 
 https://github.com/arnaudrco/exemples/wiki/Oscilloscope-pour-les-nuls
 
-<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/ba5e8b10-58ab-4864-adf8-b4f960249152" />
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/ba5e8b10-58ab-4864-adf8-b4f960249152" />
 
 
 # Stand Accueil
 
-<img width="571" height="301" alt="image" src="https://github.com/user-attachments/assets/30737963-853f-4875-83a6-7aa0f439ad53" />
+<img width="571"  alt="image" src="https://github.com/user-attachments/assets/30737963-853f-4875-83a6-7aa0f439ad53" />
 
 # Stand 3D
 
-<img width="616" height="334" alt="image" src="https://github.com/user-attachments/assets/cae2962b-1b05-4a75-996f-1f96c1ef8881" />
+<img width="616"  alt="image" src="https://github.com/user-attachments/assets/cae2962b-1b05-4a75-996f-1f96c1ef8881" />
 
 # Récréations mathématiques
 
 Les enfants apprennent des notions de [théorie des ensembles](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad#th%C3%A9orie-des-ensembles). C'est très pratique pour imprimer des objets en 3D et ajouter ou supprimer !
 
 
-<img width="283" height="168" alt="image" src="https://github.com/user-attachments/assets/908db43d-331e-4c5c-846f-e0a24dd326e6" />
+<img width="283"  alt="image" src="https://github.com/user-attachments/assets/908db43d-331e-4c5c-846f-e0a24dd326e6" />
 
 
 # Plan salle des Muses
@@ -190,7 +190,7 @@ outillage
 valise vélo
 démonter c'est à moitiée réparer !
 
-<img width="707" height="584" alt="image" src="https://github.com/user-attachments/assets/8f94467b-6f9a-4b43-b61f-f2ac30063f1b" />
+<img width="707"  alt="image" src="https://github.com/user-attachments/assets/8f94467b-6f9a-4b43-b61f-f2ac30063f1b" />
 
 
 # [Pièges](https://github.com/arnaudrco/exemples/wiki/Pi%C3%A8ge-%C3%A0-moustiques) artisanaux
@@ -204,11 +204,11 @@ Pour les moustiques suivre [ICI](https://github.com/arnaudrco/exemples/wiki/Pi%C
 
 Le tractopelle filaire était mis au rebut. Micro contrôleur esp 2€ et télécommande IR de récupération
 
-<img width="429" height="357" alt="image" src="https://github.com/user-attachments/assets/c8cf4557-3aaf-4095-9908-a7521136560d" />
+<img width="429"  alt="image" src="https://github.com/user-attachments/assets/c8cf4557-3aaf-4095-9908-a7521136560d" />
 
 Cette [batterie-de-5-cymbales](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets#reparation-dune-batterie-de-5-cymbales) était laissée à l'abandon ; sans le console dédiée, impossible de jouer ; elle a été réparée
 
-<img width="496" height="591" alt="image" src="https://github.com/user-attachments/assets/0c8d3183-6321-48f5-a783-f03bdb3527e1" />
+<img width="496"  alt="image" src="https://github.com/user-attachments/assets/0c8d3183-6321-48f5-a783-f03bdb3527e1" />
 
 Une magnifique [Mini-Austin-avec-batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb) introuvable ; la batterie 6V a été remplacé par un boitier avec 4 batteries 18650 et elle est repartie
 
@@ -231,7 +231,7 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) Table ronde Salle des Muses samedi 25 octobre 2025 15h 17h "impression 3D pour réparer" [inscription](https://framadate.org/paGajQICk9F5tfXH)
 
-<img width="491" height="506" alt="image" src="https://github.com/user-attachments/assets/d0e5cf2e-6e32-4c90-babe-e485405eabf2" />
+<img width="491"  alt="image" src="https://github.com/user-attachments/assets/d0e5cf2e-6e32-4c90-babe-e485405eabf2" />
 
 "Peut on faire des boutons avec des formes fantaisie, ou mieux : comme des perles avec un trou assez gros pour passer un fil à broder ou un brin de laine, ils pourraient servir comme cœur de fleur dans le projet des lycéens. Ils veulent récupérer customiser certains vêtements récupérés façon Frida Kahlo, on va sans doute faire beaucoup de fleurs... défilé en vue !"
 
@@ -239,15 +239,15 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 plein d'idées sur https://www.thingiverse.com et les élèves vont certainement en avoir aussi !
 
-<img width="331" height="213" alt="image" src="https://github.com/user-attachments/assets/42dcefd5-a843-4488-a368-cf0e608d9308" />
+<img width="331"  alt="image" src="https://github.com/user-attachments/assets/42dcefd5-a843-4488-a368-cf0e608d9308" />
 
 ## boutons plus compliqués
 
-<img width="264" height="137" alt="image" src="https://github.com/user-attachments/assets/aceeaf17-7801-4161-8820-8a2bd216eecd" />
+<img width="264"  alt="image" src="https://github.com/user-attachments/assets/aceeaf17-7801-4161-8820-8a2bd216eecd" />
 
 ## décorations
 
-<img width="291" height="227" alt="image" src="https://github.com/user-attachments/assets/1322bfe5-25dd-439a-89e1-881f93d005fd" />
+<img width="291"  alt="image" src="https://github.com/user-attachments/assets/1322bfe5-25dd-439a-89e1-881f93d005fd" />
 
  il faut faire des essais et regarder les fils ( Gilles ton PETG au lieu du filament PLA )  : il suffit de quelques minutes pour imprimer un petit objet ; nous avons un concepteur hier prêt à nous aider : perles fleurs, et le défilé Frida Kahlo
 
@@ -300,7 +300,7 @@ Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impre
 
 Quelques filaments de couleur
 
-<img width="869" height="533" alt="image" src="https://github.com/user-attachments/assets/b9944e6a-7382-44af-90a0-4c8e9914f97f" />
+<img width="869" alt="image" src="https://github.com/user-attachments/assets/b9944e6a-7382-44af-90a0-4c8e9914f97f" />
 
 Nous n'avons pas beaucoup de place pour stocker et nos placards sont pleins ; les imprimantes sont couteuses et souvent volumineuses ; pourquoi ne pas prendre une ancienne imprimante [jouet](https://github.com/arnaudrco/festisol/wiki/Imprimante-3D-jouet-TINA2) et la remettre à neuf ? 
 
