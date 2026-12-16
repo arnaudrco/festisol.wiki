@@ -365,7 +365,7 @@ Le projet auquel nous participons avec les lycéens c'est "troque ton froc", pou
 
 # [Ruche connectée](https://github.com/arnaudrco/exemples/wiki/Ruche-connect%C3%A9e)
 
-<img width="687" height="758" alt="image" src="https://github.com/user-attachments/assets/488fdf42-9876-46a3-9335-87f8f95ab92c" />
+<img width="687"  alt="image" src="https://github.com/user-attachments/assets/488fdf42-9876-46a3-9335-87f8f95ab92c" />
 
 
 # Piège pour frelons asiatiques
@@ -381,27 +381,27 @@ Commentaire de Patrick : Pas de miel pour les pièges à frelon. Une recette cla
 
 ## nids de frelons
 
-<img width="552" height="466" alt="image" src="https://github.com/user-attachments/assets/ad49bb16-a140-4324-b721-3df37ef40030" />
+<img width="552"  alt="image" src="https://github.com/user-attachments/assets/ad49bb16-a140-4324-b721-3df37ef40030" />
 
 
 ## installation de pièges
 
-<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/b65ccc1c-a6f9-4fe4-81d8-1c030f146c3f" />
+<img width="300"  alt="image" src="https://github.com/user-attachments/assets/b65ccc1c-a6f9-4fe4-81d8-1c030f146c3f" />
 
 
 Yannick d'Orsay suit l'installation de pièges
 
-<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/96af0524-c398-4220-a1c8-cec40e0d7ecc" />
+<img width="225"  alt="image" src="https://github.com/user-attachments/assets/96af0524-c398-4220-a1c8-cec40e0d7ecc" />
 
 Piège avec sirop de cassis, alcool, rempli de frelons asiatiques
 
-<img width="547" height="695" alt="image" src="https://github.com/user-attachments/assets/7ec1dbc2-9e4c-45ee-8e6d-368630acc87f" />
+<img width="547"  alt="image" src="https://github.com/user-attachments/assets/7ec1dbc2-9e4c-45ee-8e6d-368630acc87f" />
 
 # [Poulaillers](https://github.com/arnaudrco/exemples/wiki/Poulailler) avec Nathan et Lucas
 
 Bravo à nos deux étudiants !
 
-<img width="439" height="385" alt="image" src="https://github.com/user-attachments/assets/baa1eae2-1862-4341-aaf7-559ebfa62f77" />
+<img width="439"  alt="image" src="https://github.com/user-attachments/assets/baa1eae2-1862-4341-aaf7-559ebfa62f77" />
 
 # References
 
@@ -411,7 +411,7 @@ https://www.cevennes-parcnational.fr/
 
 Avec ANUMBY piège à [moustiques](https://github.com/arnaudrco/exemples/wiki/Pi%C3%A8ge-%C3%A0-moustiques)
 
-<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/3255439d-c539-45fe-a5fe-5b0c6f9e4e96" />
+<img width="225"  alt="image" src="https://github.com/user-attachments/assets/3255439d-c539-45fe-a5fe-5b0c6f9e4e96" />
 
 * [Telemetre](https://github.com/arnaudrco/exemples/wiki/Telemetre)
 1. [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
